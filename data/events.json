@@ -1,35 +1,5 @@
 [
  {
-  "id": "2026-11-28T17:24:01+00:00-240584500-arrival",
-  "type": "arrival",
-  "mmsi": 240584500,
-  "name": "CHRISTOS XXXI",
-  "lat": 37.95945,
-  "lon": 23.574066666666667,
-  "time_utc": "2026-11-28T17:24:01+00:00",
-  "text": "CHRISTOS XXXI arrived at Perama at 17:24 UTC."
- },
- {
-  "id": "2026-11-28T17:24:01+00:00-241442000-arrival",
-  "type": "arrival",
-  "mmsi": 241442000,
-  "name": "PANTANASSA",
-  "lat": 38.03531666666667,
-  "lon": 23.53667,
-  "time_utc": "2026-11-28T17:24:01+00:00",
-  "text": "PANTANASSA (special craft) arrived at Elefsina at 17:24 UTC."
- },
- {
-  "id": "2026-11-28T17:24:01+00:00-538010119-anchoring",
-  "type": "anchoring",
-  "mmsi": 538010119,
-  "name": "LEONIDAS Z",
-  "lat": 37.87047333333333,
-  "lon": 23.542996666666667,
-  "time_utc": "2026-11-28T17:24:01+00:00",
-  "text": "LEONIDAS Z anchored at Piraeus anchorage at 17:24 UTC."
- },
- {
   "id": "2026-11-28T17:43:43+00:00-237002600-departure",
   "type": "departure",
   "mmsi": 237002600,
@@ -5428,5 +5398,35 @@
   "lon": null,
   "time_utc": "2026-11-30T17:05:18+00:00",
   "text": "9 vessels lying at Elefsis Bay anchorage at 17:05 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-11-30T17:24:31+00:00-240917000-departure",
+  "type": "departure",
+  "mmsi": 240917000,
+  "name": "VERNICOS MASTER",
+  "lat": 37.969566666666665,
+  "lon": 23.54558666666667,
+  "time_utc": "2026-11-30T17:24:31+00:00",
+  "text": "VERNICOS MASTER (special craft) departed Elefsina at 17:24 UTC, making 5.5 knots."
+ },
+ {
+  "id": "2026-11-30T17:24:31+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-11-30T17:24:31+00:00",
+  "text": "7 vessels lying at Piraeus anchorage at 17:24 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-11-30T17:24:31+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-11-30T17:24:31+00:00",
+  "text": "7 vessels lying at Elefsis Bay anchorage at 17:24 UTC (down 2 since the previous snapshot)."
  }
 ]
