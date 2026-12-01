@@ -1,85 +1,5 @@
 [
  {
-  "id": "2026-11-29T09:06:20+00:00-237002600-arrival",
-  "type": "arrival",
-  "mmsi": 237002600,
-  "name": "APOLLON HELLAS",
-  "lat": 37.94486666666667,
-  "lon": 23.640991666666665,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "APOLLON HELLAS (passenger) arrived at Piraeus at 09:06 UTC."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-237816200-departure",
-  "type": "departure",
-  "mmsi": 237816200,
-  "name": "IOANNIS THIRESIA",
-  "lat": 37.95920666666667,
-  "lon": 23.537866666666666,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "IOANNIS THIRESIA (passenger) departed Salamina (Paloukia) at 09:06 UTC, making 6.3 knots."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-240438000-anchoring",
-  "type": "anchoring",
-  "mmsi": 240438000,
-  "name": "APILIOTIS",
-  "lat": 37.97059,
-  "lon": 23.346928333333334,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "APILIOTIS (tanker) anchored at open water (37.971, 23.347) at 09:06 UTC."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-241370000-departure",
-  "type": "departure",
-  "mmsi": 241370000,
-  "name": "AGONISTIS",
-  "lat": 38.03008166666667,
-  "lon": 23.548175,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "AGONISTIS (special craft) departed Elefsina at 09:06 UTC, making 4.9 knots."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-241802000-arrival",
-  "type": "arrival",
-  "mmsi": 241802000,
-  "name": "AERO 1 HIGHSPEED",
-  "lat": 37.94287666666666,
-  "lon": 23.641878333333334,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "AERO 1 HIGHSPEED (high-speed craft) arrived at Piraeus at 09:06 UTC."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-241911000-departure",
-  "type": "departure",
-  "mmsi": 241911000,
-  "name": "CAPTAIN GIANNIS P.",
-  "lat": 37.939105000000005,
-  "lon": 23.603261666666665,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "CAPTAIN GIANNIS P. (special craft) departed Piraeus at 09:06 UTC, making 6.5 knots."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-271052266-anchoring",
-  "type": "anchoring",
-  "mmsi": 271052266,
-  "name": "MEDKON ANKARA",
-  "lat": 37.90406666666667,
-  "lon": 23.540583333333334,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "MEDKON ANKARA (cargo) anchored at Piraeus anchorage at 09:06 UTC."
- },
- {
-  "id": "2026-11-29T09:06:20+00:00-636018167-anchoring",
-  "type": "anchoring",
-  "mmsi": 636018167,
-  "name": "CONTSHIP ECO",
-  "lat": 37.90289333333333,
-  "lon": 23.55153,
-  "time_utc": "2026-11-29T09:06:20+00:00",
-  "text": "CONTSHIP ECO (cargo) anchored at Piraeus anchorage at 09:06 UTC."
- },
- {
   "id": "2026-11-29T09:25:02+00:00-237040100-departure",
   "type": "departure",
   "mmsi": 237040100,
@@ -5198,5 +5118,45 @@
   "lon": null,
   "time_utc": "2026-12-01T08:51:20+00:00",
   "text": "7 vessels lying at Elefsis Bay anchorage at 08:51 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-01T09:08:50+00:00-239056300-arrival",
+  "type": "arrival",
+  "mmsi": 239056300,
+  "name": "ACHAEOS",
+  "lat": 37.94522166666666,
+  "lon": 23.641360000000002,
+  "time_utc": "2026-12-01T09:08:50+00:00",
+  "text": "ACHAEOS (passenger) arrived at Piraeus at 09:08 UTC."
+ },
+ {
+  "id": "2026-12-01T09:08:50+00:00-239719900-arrival",
+  "type": "arrival",
+  "mmsi": 239719900,
+  "name": "ANTIGONE",
+  "lat": 37.74506833333333,
+  "lon": 23.425146666666667,
+  "time_utc": "2026-12-01T09:08:50+00:00",
+  "text": "ANTIGONE (passenger) arrived at Aegina at 09:08 UTC."
+ },
+ {
+  "id": "2026-12-01T09:08:50+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-01T09:08:50+00:00",
+  "text": "7 vessels lying at Piraeus anchorage at 09:08 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-01T09:08:50+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-01T09:08:50+00:00",
+  "text": "8 vessels lying at Elefsis Bay anchorage at 09:08 UTC (up 1 since the previous snapshot)."
  }
 ]
