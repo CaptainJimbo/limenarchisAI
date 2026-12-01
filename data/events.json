@@ -1,85 +1,5 @@
 [
  {
-  "id": "2026-11-29T13:43:17+00:00-237816200-arrival",
-  "type": "arrival",
-  "mmsi": 237816200,
-  "name": "IOANNIS THIRESIA",
-  "lat": 37.96545666666667,
-  "lon": 23.530145,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "IOANNIS THIRESIA (passenger) arrived at Salamina (Paloukia) at 13:43 UTC."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-240098600-arrival",
-  "type": "arrival",
-  "mmsi": 240098600,
-  "name": "PROTOPOROS XIV",
-  "lat": 37.96561666666666,
-  "lon": 23.5305,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "PROTOPOROS XIV (passenger) arrived at Salamina (Paloukia) at 13:43 UTC."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-241611000-anchoring",
-  "type": "anchoring",
-  "mmsi": 241611000,
-  "name": "KALIKRATIS",
-  "lat": 37.91704666666667,
-  "lon": 23.547365,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "KALIKRATIS (tanker) anchored at Piraeus anchorage at 13:43 UTC."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-241750000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241750000,
-  "name": "SEAVEN HOPE",
-  "lat": 38.01108333333333,
-  "lon": 23.567833333333333,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "SEAVEN HOPE (tanker) weighed anchor at Elefsis Bay anchorage at 13:43 UTC and is underway at 4.1 knots."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-241928000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241928000,
-  "name": "CAPTAIN VAGGELIS Z",
-  "lat": 38.031595,
-  "lon": 23.510036666666668,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "CAPTAIN VAGGELIS Z (tug/tow) weighed anchor at Elefsis Bay anchorage at 13:43 UTC and is underway at 6.0 knots."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-255916562-anchoring",
-  "type": "anchoring",
-  "mmsi": 255916562,
-  "name": "FRES",
-  "lat": 37.905155,
-  "lon": 23.045183333333334,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "FRES anchored at 4 km off Corinth Canal (Isthmia) at 13:43 UTC."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "5 vessels lying at Piraeus anchorage at 13:43 UTC (up 2 since the previous snapshot)."
- },
- {
-  "id": "2026-11-29T13:43:17+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-11-29T13:43:17+00:00",
-  "text": "5 vessels lying at Elefsis Bay anchorage at 13:43 UTC (down 4 since the previous snapshot)."
- },
- {
   "id": "2026-11-29T14:05:46+00:00-237363700-departure",
   "type": "departure",
   "mmsi": 237363700,
@@ -5228,5 +5148,45 @@
   "lon": null,
   "time_utc": "2026-12-01T13:32:30+00:00",
   "text": "7 vessels lying at Elefsis Bay anchorage at 13:32 UTC (down 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-01T13:47:23+00:00-239719900-departure",
+  "type": "departure",
+  "mmsi": 239719900,
+  "name": "ANTIGONE",
+  "lat": 37.76389166666667,
+  "lon": 23.412095,
+  "time_utc": "2026-12-01T13:47:23+00:00",
+  "text": "ANTIGONE (passenger) departed Aegina at 13:47 UTC, making 10.4 knots."
+ },
+ {
+  "id": "2026-12-01T13:47:23+00:00-240699400-departure",
+  "type": "departure",
+  "mmsi": 240699400,
+  "name": "PROTOPOROS XIX",
+  "lat": 37.961983333333336,
+  "lon": 23.553963333333336,
+  "time_utc": "2026-12-01T13:47:23+00:00",
+  "text": "PROTOPOROS XIX (passenger) departed Salamina (Paloukia) at 13:47 UTC, making 5.9 knots."
+ },
+ {
+  "id": "2026-12-01T13:47:23+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-01T13:47:23+00:00",
+  "text": "7 vessels lying at Piraeus anchorage at 13:47 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-01T13:47:23+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-01T13:47:23+00:00",
+  "text": "6 vessels lying at Elefsis Bay anchorage at 13:47 UTC (down 1 since the previous snapshot)."
  }
 ]
