@@ -1,35 +1,5 @@
 [
  {
-  "id": "2026-12-01T16:46:36+00:00-239056300-arrival",
-  "type": "arrival",
-  "mmsi": 239056300,
-  "name": "ACHAEOS",
-  "lat": 37.94526333333333,
-  "lon": 23.641336666666668,
-  "time_utc": "2026-12-01T16:46:36+00:00",
-  "text": "ACHAEOS (passenger) arrived at Piraeus at 16:46 UTC."
- },
- {
-  "id": "2026-12-01T16:46:36+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-01T16:46:36+00:00",
-  "text": "6 vessels lying at Piraeus anchorage at 16:46 UTC (up 2 since the previous snapshot)."
- },
- {
-  "id": "2026-12-01T16:46:36+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-01T16:46:36+00:00",
-  "text": "7 vessels lying at Elefsis Bay anchorage at 16:46 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-01T17:06:49+00:00-240053300-arrival",
   "type": "arrival",
   "mmsi": 240053300,
@@ -5918,5 +5888,55 @@
   "lon": null,
   "time_utc": "2026-12-03T16:33:40+00:00",
   "text": "9 vessels lying at Piraeus anchorage at 16:33 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-03T16:47:57+00:00-239056300-departure",
+  "type": "departure",
+  "mmsi": 239056300,
+  "name": "ACHAEOS",
+  "lat": 37.748745,
+  "lon": 23.41332,
+  "time_utc": "2026-12-03T16:47:57+00:00",
+  "text": "ACHAEOS (passenger) departed Aegina at 16:47 UTC, making 14.0 knots."
+ },
+ {
+  "id": "2026-12-03T16:47:57+00:00-239982900-departure",
+  "type": "departure",
+  "mmsi": 239982900,
+  "name": "PARALOS",
+  "lat": 37.96223333333333,
+  "lon": 23.531316666666665,
+  "time_utc": "2026-12-03T16:47:57+00:00",
+  "text": "PARALOS departed Salamina (Paloukia) at 16:47 UTC, making 6.3 knots."
+ },
+ {
+  "id": "2026-12-03T16:47:57+00:00-240558000-departure",
+  "type": "departure",
+  "mmsi": 240558000,
+  "name": "NISSOS RODOS",
+  "lat": 37.77923333333333,
+  "lon": 23.641816666666667,
+  "time_utc": "2026-12-03T16:47:57+00:00",
+  "text": "NISSOS RODOS (passenger) departed Piraeus at 16:47 UTC, making 21.4 knots."
+ },
+ {
+  "id": "2026-12-03T16:47:57+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-03T16:47:57+00:00",
+  "text": "10 vessels lying at Piraeus anchorage at 16:47 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-03T16:47:57+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-03T16:47:57+00:00",
+  "text": "13 vessels lying at Elefsis Bay anchorage at 16:47 UTC (up 3 since the previous snapshot)."
  }
 ]
