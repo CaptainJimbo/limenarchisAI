@@ -1,35 +1,5 @@
 [
  {
-  "id": "2026-12-02T19:06:17+00:00-237818200-arrival",
-  "type": "arrival",
-  "mmsi": 237818200,
-  "name": "FANEROMENI",
-  "lat": 37.965178333333334,
-  "lon": 23.529516666666666,
-  "time_utc": "2026-12-02T19:06:17+00:00",
-  "text": "FANEROMENI (passenger) arrived at Salamina (Paloukia) at 19:06 UTC."
- },
- {
-  "id": "2026-12-02T19:06:17+00:00-239005400-arrival",
-  "type": "arrival",
-  "mmsi": 239005400,
-  "name": "MATOULA K",
-  "lat": 37.96562166666667,
-  "lon": 23.530281666666667,
-  "time_utc": "2026-12-02T19:06:17+00:00",
-  "text": "MATOULA K (passenger) arrived at Salamina (Paloukia) at 19:06 UTC."
- },
- {
-  "id": "2026-12-02T19:06:17+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-02T19:06:17+00:00",
-  "text": "6 vessels lying at Piraeus anchorage at 19:06 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-02T19:29:26+00:00-239546200-arrival",
   "type": "arrival",
   "mmsi": 239546200,
@@ -6728,5 +6698,45 @@
   "lon": null,
   "time_utc": "2026-12-04T19:04:54+00:00",
   "text": "8 vessels lying at Elefsis Bay anchorage at 19:04 UTC (down 4 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-04T19:24:27+00:00-209262000-departure",
+  "type": "departure",
+  "mmsi": 209262000,
+  "name": "ASTERION II",
+  "lat": 37.93453833333333,
+  "lon": 23.614048333333336,
+  "time_utc": "2026-12-04T19:24:27+00:00",
+  "text": "ASTERION II departed Piraeus at 19:24 UTC, making 13.0 knots."
+ },
+ {
+  "id": "2026-12-04T19:24:27+00:00-237818200-arrival",
+  "type": "arrival",
+  "mmsi": 237818200,
+  "name": "FANEROMENI",
+  "lat": 37.965606666666666,
+  "lon": 23.530293333333336,
+  "time_utc": "2026-12-04T19:24:27+00:00",
+  "text": "FANEROMENI (passenger) arrived at Salamina (Paloukia) at 19:24 UTC."
+ },
+ {
+  "id": "2026-12-04T19:24:27+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-04T19:24:27+00:00",
+  "text": "9 vessels lying at Piraeus anchorage at 19:24 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-04T19:24:27+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-04T19:24:27+00:00",
+  "text": "7 vessels lying at Elefsis Bay anchorage at 19:24 UTC (down 1 since the previous snapshot)."
  }
 ]
