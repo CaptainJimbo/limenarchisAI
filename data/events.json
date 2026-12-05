@@ -1,45 +1,5 @@
 [
  {
-  "id": "2026-12-03T04:33:55+00:00-237040100-departure",
-  "type": "departure",
-  "mmsi": 237040100,
-  "name": "ELENI",
-  "lat": 37.94381833333333,
-  "lon": 23.641671666666664,
-  "time_utc": "2026-12-03T04:33:55+00:00",
-  "text": "ELENI (passenger) departed Piraeus at 04:33 UTC, making 2.3 knots."
- },
- {
-  "id": "2026-12-03T04:33:55+00:00-240922000-arrival",
-  "type": "arrival",
-  "mmsi": 240922000,
-  "name": "PROTUG 17",
-  "lat": 37.934695000000005,
-  "lon": 23.622688333333333,
-  "time_utc": "2026-12-03T04:33:55+00:00",
-  "text": "PROTUG 17 (special craft) arrived at Piraeus at 04:33 UTC."
- },
- {
-  "id": "2026-12-03T04:33:55+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-03T04:33:55+00:00",
-  "text": "4 vessels lying at Piraeus anchorage at 04:33 UTC (up 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-03T04:33:55+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-03T04:33:55+00:00",
-  "text": "12 vessels lying at Elefsis Bay anchorage at 04:33 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-03T04:49:24+00:00-237562900-departure",
   "type": "departure",
   "mmsi": 237562900,
@@ -6768,5 +6728,55 @@
   "lon": null,
   "time_utc": "2026-12-05T04:26:03+00:00",
   "text": "12 vessels lying at Elefsis Bay anchorage at 04:26 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-05T04:43:26+00:00-210989000-anchoring",
+  "type": "anchoring",
+  "mmsi": 210989000,
+  "name": "IONIA",
+  "lat": 37.876783333333336,
+  "lon": 23.52511666666667,
+  "time_utc": "2026-12-05T04:43:26+00:00",
+  "text": "IONIA (cargo) anchored at open water (37.877, 23.525) at 04:43 UTC."
+ },
+ {
+  "id": "2026-12-05T04:43:26+00:00-237040100-arrival",
+  "type": "arrival",
+  "mmsi": 237040100,
+  "name": "ELENI",
+  "lat": 37.944336666666665,
+  "lon": 23.642331666666667,
+  "time_utc": "2026-12-05T04:43:26+00:00",
+  "text": "ELENI (passenger) arrived at Piraeus at 04:43 UTC."
+ },
+ {
+  "id": "2026-12-05T04:43:26+00:00-237296900-departure",
+  "type": "departure",
+  "mmsi": 237296900,
+  "name": "EVGENIA",
+  "lat": 37.295385,
+  "lon": 23.09207,
+  "time_utc": "2026-12-05T04:43:26+00:00",
+  "text": "EVGENIA (cargo) departed Spetses at 04:43 UTC, making 6.6 knots."
+ },
+ {
+  "id": "2026-12-05T04:43:26+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-05T04:43:26+00:00",
+  "text": "9 vessels lying at Piraeus anchorage at 04:43 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-05T04:43:26+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-05T04:43:26+00:00",
+  "text": "10 vessels lying at Elefsis Bay anchorage at 04:43 UTC (down 2 since the previous snapshot)."
  }
 ]
