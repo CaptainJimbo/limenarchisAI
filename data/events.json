@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-03T03:35:49+00:00-241911000-arrival",
-  "type": "arrival",
-  "mmsi": 241911000,
-  "name": "CAPTAIN GIANNIS P.",
-  "lat": 37.93913666666666,
-  "lon": 23.6335,
-  "time_utc": "2026-12-03T03:35:49+00:00",
-  "text": "CAPTAIN GIANNIS P. (special craft) arrived at Piraeus at 03:35 UTC."
- },
- {
   "id": "2026-12-03T03:50:56+00:00-239546200-departure",
   "type": "departure",
   "mmsi": 239546200,
@@ -6768,5 +6758,35 @@
   "lon": null,
   "time_utc": "2026-12-05T03:27:04+00:00",
   "text": "10 vessels lying at Elefsis Bay anchorage at 03:27 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-05T03:43:25+00:00-239532100-arrival",
+  "type": "arrival",
+  "mmsi": 239532100,
+  "name": "GEORGIOS",
+  "lat": 37.96539166666666,
+  "lon": 23.53026,
+  "time_utc": "2026-12-05T03:43:25+00:00",
+  "text": "GEORGIOS (passenger) arrived at Salamina (Paloukia) at 03:43 UTC."
+ },
+ {
+  "id": "2026-12-05T03:43:25+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-05T03:43:25+00:00",
+  "text": "8 vessels lying at Piraeus anchorage at 03:43 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-05T03:43:25+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-05T03:43:25+00:00",
+  "text": "13 vessels lying at Elefsis Bay anchorage at 03:43 UTC (up 3 since the previous snapshot)."
  }
 ]
