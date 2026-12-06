@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-04T00:16:19+00:00-563314600-anchoring",
-  "type": "anchoring",
-  "mmsi": 563314600,
-  "name": "MAREX MIA",
-  "lat": 37.91478166666666,
-  "lon": 23.54215333333333,
-  "time_utc": "2026-12-04T00:16:19+00:00",
-  "text": "MAREX MIA (tanker) anchored at Piraeus anchorage at 00:16 UTC."
- },
- {
   "id": "2026-12-04T01:14:03+00:00-240053300-departure",
   "type": "departure",
   "mmsi": 240053300,
@@ -6928,5 +6918,35 @@
   "lon": null,
   "time_utc": "2026-12-06T00:13:19+00:00",
   "text": "7 vessels lying at Elefsis Bay anchorage at 00:13 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-06T00:45:38+00:00-247095300-anchoring",
+  "type": "anchoring",
+  "mmsi": 247095300,
+  "name": "SYN ACRAB",
+  "lat": 37.393521666666665,
+  "lon": 23.396888333333333,
+  "time_utc": "2026-12-06T00:45:38+00:00",
+  "text": "SYN ACRAB (tanker) anchored at 8 km off Hydra at 00:45 UTC."
+ },
+ {
+  "id": "2026-12-06T00:45:38+00:00-248215000-anchoring",
+  "type": "anchoring",
+  "mmsi": 248215000,
+  "name": "BALSARE 3",
+  "lat": 37.90840166666667,
+  "lon": 23.541633333333333,
+  "time_utc": "2026-12-06T00:45:38+00:00",
+  "text": "BALSARE 3 (cargo) anchored at Piraeus anchorage at 00:45 UTC."
+ },
+ {
+  "id": "2026-12-06T00:45:38+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-06T00:45:38+00:00",
+  "text": "4 vessels lying at Elefsis Bay anchorage at 00:45 UTC (down 3 since the previous snapshot)."
  }
 ]
