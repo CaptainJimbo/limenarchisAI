@@ -1,25 +1,5 @@
 [
  {
-  "id": "2026-12-05T00:43:43+00:00-239627000-arrival",
-  "type": "arrival",
-  "mmsi": 239627000,
-  "name": "DIONISIOS SOLOMOS",
-  "lat": 37.94273666666666,
-  "lon": 23.639951666666665,
-  "time_utc": "2026-12-05T00:43:43+00:00",
-  "text": "DIONISIOS SOLOMOS arrived at Piraeus at 00:43 UTC."
- },
- {
-  "id": "2026-12-05T00:43:43+00:00-239627000-anchoring",
-  "type": "anchoring",
-  "mmsi": 239627000,
-  "name": "DIONISIOS SOLOMOS",
-  "lat": 37.94273666666666,
-  "lon": 23.639951666666665,
-  "time_utc": "2026-12-05T00:43:43+00:00",
-  "text": "DIONISIOS SOLOMOS anchored at Piraeus at 00:43 UTC."
- },
- {
   "id": "2026-12-05T01:06:10+00:00-241391000-weighed_anchor",
   "type": "weighed_anchor",
   "mmsi": 241391000,
@@ -6308,5 +6288,25 @@
   "lon": null,
   "time_utc": "2026-12-07T00:13:40+00:00",
   "text": "6 vessels lying at Elefsis Bay anchorage at 00:13 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-07T00:46:38+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-07T00:46:38+00:00",
+  "text": "8 vessels lying at Piraeus anchorage at 00:46 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-07T00:46:38+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-07T00:46:38+00:00",
+  "text": "8 vessels lying at Elefsis Bay anchorage at 00:46 UTC (up 2 since the previous snapshot)."
  }
 ]
