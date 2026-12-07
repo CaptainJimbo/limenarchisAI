@@ -1,45 +1,5 @@
 [
  {
-  "id": "2026-12-05T19:43:53+00:00-239710000-departure",
-  "type": "departure",
-  "mmsi": 239710000,
-  "name": "BLUE STAR 1",
-  "lat": 37.787,
-  "lon": 23.640833333333333,
-  "time_utc": "2026-12-05T19:43:53+00:00",
-  "text": "BLUE STAR 1 (passenger) departed Piraeus at 19:43 UTC, making 22.5 knots."
- },
- {
-  "id": "2026-12-05T19:43:53+00:00-538008157-anchoring",
-  "type": "anchoring",
-  "mmsi": 538008157,
-  "name": "PROMETHEUS ENERGY",
-  "lat": 37.85944,
-  "lon": 23.537446666666664,
-  "time_utc": "2026-12-05T19:43:53+00:00",
-  "text": "PROMETHEUS ENERGY (tanker) anchored at open water (37.859, 23.537) at 19:43 UTC."
- },
- {
-  "id": "2026-12-05T19:43:53+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-05T19:43:53+00:00",
-  "text": "12 vessels lying at Piraeus anchorage at 19:43 UTC (down 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-05T19:43:53+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-05T19:43:53+00:00",
-  "text": "14 vessels lying at Elefsis Bay anchorage at 19:43 UTC (up 4 since the previous snapshot)."
- },
- {
   "id": "2026-12-05T20:05:27+00:00-census-Piraeus anchorage",
   "type": "anchorage_census",
   "mmsi": null,
@@ -6108,5 +6068,55 @@
   "lon": null,
   "time_utc": "2026-12-07T19:37:48+00:00",
   "text": "9 vessels lying at Elefsis Bay anchorage at 19:37 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-07T19:47:42+00:00-240819300-arrival",
+  "type": "arrival",
+  "mmsi": 240819300,
+  "name": "PANAGIOTIS PS",
+  "lat": 37.965291666666666,
+  "lon": 23.529780000000002,
+  "time_utc": "2026-12-07T19:47:42+00:00",
+  "text": "PANAGIOTIS PS (passenger) arrived at Salamina (Paloukia) at 19:47 UTC."
+ },
+ {
+  "id": "2026-12-07T19:47:42+00:00-241911000-departure",
+  "type": "departure",
+  "mmsi": 241911000,
+  "name": "CAPTAIN GIANNIS P.",
+  "lat": 37.95018833333334,
+  "lon": 23.597233333333335,
+  "time_utc": "2026-12-07T19:47:42+00:00",
+  "text": "CAPTAIN GIANNIS P. (special craft) departed Piraeus at 19:47 UTC, making 3.4 knots."
+ },
+ {
+  "id": "2026-12-07T19:47:42+00:00-256210000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 256210000,
+  "name": "MARVEA",
+  "lat": 37.770966666666666,
+  "lon": 23.640316666666667,
+  "time_utc": "2026-12-07T19:47:42+00:00",
+  "text": "MARVEA (tanker) weighed anchor at Piraeus anchorage at 19:47 UTC and is underway at 12.6 knots."
+ },
+ {
+  "id": "2026-12-07T19:47:42+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-07T19:47:42+00:00",
+  "text": "8 vessels lying at Piraeus anchorage at 19:47 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-07T19:47:42+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-07T19:47:42+00:00",
+  "text": "10 vessels lying at Elefsis Bay anchorage at 19:47 UTC (up 1 since the previous snapshot)."
  }
 ]
