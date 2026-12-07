@@ -1,55 +1,5 @@
 [
  {
-  "id": "2026-12-05T15:05:28+00:00-210741000-arrival",
-  "type": "arrival",
-  "mmsi": 210741000,
-  "name": "AERO 4 HIGHSPEED",
-  "lat": 37.943083333333334,
-  "lon": 23.64271666666667,
-  "time_utc": "2026-12-05T15:05:28+00:00",
-  "text": "AERO 4 HIGHSPEED (high-speed craft) arrived at Piraeus at 15:05 UTC."
- },
- {
-  "id": "2026-12-05T15:05:28+00:00-237932700-arrival",
-  "type": "arrival",
-  "mmsi": 237932700,
-  "name": "ATHINA P",
-  "lat": 37.96593,
-  "lon": 23.530725,
-  "time_utc": "2026-12-05T15:05:28+00:00",
-  "text": "ATHINA P (passenger) arrived at Salamina (Paloukia) at 15:05 UTC."
- },
- {
-  "id": "2026-12-05T15:05:28+00:00-240612000-arrival",
-  "type": "arrival",
-  "mmsi": 240612000,
-  "name": "IFESTOS 3",
-  "lat": 37.972085,
-  "lon": 23.53062333333333,
-  "time_utc": "2026-12-05T15:05:28+00:00",
-  "text": "IFESTOS 3 (special craft) arrived at Salamina (Paloukia) at 15:05 UTC."
- },
- {
-  "id": "2026-12-05T15:05:28+00:00-241802000-departure",
-  "type": "departure",
-  "mmsi": 241802000,
-  "name": "AERO 1 HIGHSPEED",
-  "lat": 37.93908333333333,
-  "lon": 23.624613333333333,
-  "time_utc": "2026-12-05T15:05:28+00:00",
-  "text": "AERO 1 HIGHSPEED (high-speed craft) departed Piraeus at 15:05 UTC, making 9.7 knots."
- },
- {
-  "id": "2026-12-05T15:05:28+00:00-356503000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 356503000,
-  "name": "PING HAI WAN",
-  "lat": 38.01575166666667,
-  "lon": 23.555166666666665,
-  "time_utc": "2026-12-05T15:05:28+00:00",
-  "text": "PING HAI WAN (tanker) weighed anchor at 3 km off Elefsina at 15:05 UTC and is underway at 7.7 knots."
- },
- {
   "id": "2026-12-05T15:24:57+00:00-237040100-departure",
   "type": "departure",
   "mmsi": 237040100,
@@ -5898,5 +5848,65 @@
   "lon": null,
   "time_utc": "2026-12-07T14:44:00+00:00",
   "text": "12 vessels lying at Elefsis Bay anchorage at 14:44 UTC (up 4 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-07T15:06:03+00:00-237040100-departure",
+  "type": "departure",
+  "mmsi": 237040100,
+  "name": "ELENI",
+  "lat": 37.756573333333336,
+  "lon": 23.414155,
+  "time_utc": "2026-12-07T15:06:03+00:00",
+  "text": "ELENI (passenger) departed Aegina at 15:06 UTC, making 12.0 knots."
+ },
+ {
+  "id": "2026-12-07T15:06:03+00:00-241802000-departure",
+  "type": "departure",
+  "mmsi": 241802000,
+  "name": "AERO 1 HIGHSPEED",
+  "lat": 37.77505,
+  "lon": 23.429528333333334,
+  "time_utc": "2026-12-07T15:06:03+00:00",
+  "text": "AERO 1 HIGHSPEED (high-speed craft) departed Piraeus at 15:06 UTC, making 29.2 knots."
+ },
+ {
+  "id": "2026-12-07T15:06:03+00:00-241804000-departure",
+  "type": "departure",
+  "mmsi": 241804000,
+  "name": "AERO 3 HIGHSPEED",
+  "lat": 37.935860000000005,
+  "lon": 23.617070000000002,
+  "time_utc": "2026-12-07T15:06:03+00:00",
+  "text": "AERO 3 HIGHSPEED (high-speed craft) departed Piraeus at 15:06 UTC, making 16.2 knots."
+ },
+ {
+  "id": "2026-12-07T15:06:03+00:00-241972000-departure",
+  "type": "departure",
+  "mmsi": 241972000,
+  "name": "REA",
+  "lat": 37.94571833333334,
+  "lon": 23.586405,
+  "time_utc": "2026-12-07T15:06:03+00:00",
+  "text": "REA (special craft) departed Piraeus at 15:06 UTC, making 4.4 knots."
+ },
+ {
+  "id": "2026-12-07T15:06:03+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-07T15:06:03+00:00",
+  "text": "8 vessels lying at Piraeus anchorage at 15:06 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-07T15:06:03+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-07T15:06:03+00:00",
+  "text": "11 vessels lying at Elefsis Bay anchorage at 15:06 UTC (down 1 since the previous snapshot)."
  }
 ]
