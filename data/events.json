@@ -1,75 +1,5 @@
 [
  {
-  "id": "2026-12-08T12:30:52+00:00-210658000-departure",
-  "type": "departure",
-  "mmsi": 210658000,
-  "name": "MAGIC 5",
-  "lat": 37.26818166666667,
-  "lon": 23.156395,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "MAGIC 5 (high-speed craft) departed Porto Heli at 12:30 UTC, making 4.7 knots."
- },
- {
-  "id": "2026-12-08T12:30:52+00:00-237112600-departure",
-  "type": "departure",
-  "mmsi": 237112600,
-  "name": "AG.ANTONIOS",
-  "lat": 37.90343666666667,
-  "lon": 23.58540833333333,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "AG.ANTONIOS (cargo) departed Elefsina at 12:30 UTC, making 9.3 knots."
- },
- {
-  "id": "2026-12-08T12:30:52+00:00-240732000-arrival",
-  "type": "arrival",
-  "mmsi": 240732000,
-  "name": "AEGEAN VIII",
-  "lat": 38.037643333333335,
-  "lon": 23.532871666666665,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "AEGEAN VIII arrived at Elefsina at 12:30 UTC."
- },
- {
-  "id": "2026-12-08T12:30:52+00:00-241012000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241012000,
-  "name": "CHRISTOS XX",
-  "lat": 38.03286833333333,
-  "lon": 23.510136666666664,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "CHRISTOS XX (special craft) weighed anchor at Elefsis Bay anchorage at 12:30 UTC and is underway at 6.3 knots."
- },
- {
-  "id": "2026-12-08T12:30:52+00:00-241794000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241794000,
-  "name": "AKTEA II OSRV",
-  "lat": 37.91487333333334,
-  "lon": 23.593106666666664,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "AKTEA II OSRV (tanker) weighed anchor at Piraeus anchorage at 12:30 UTC and is underway at 2.4 knots."
- },
- {
-  "id": "2026-12-08T12:30:52+00:00-241802000-departure",
-  "type": "departure",
-  "mmsi": 241802000,
-  "name": "AERO 1 HIGHSPEED",
-  "lat": 37.94131,
-  "lon": 23.635551666666668,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "AERO 1 HIGHSPEED (high-speed craft) departed Aegina at 12:30 UTC, making 9.5 knots."
- },
- {
-  "id": "2026-12-08T12:30:52+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-08T12:30:52+00:00",
-  "text": "5 vessels lying at Elefsis Bay anchorage at 12:30 UTC (down 2 since the previous snapshot)."
- },
- {
   "id": "2026-12-08T12:44:36+00:00-240376600-arrival",
   "type": "arrival",
   "mmsi": 240376600,
@@ -6918,5 +6848,35 @@
   "lon": null,
   "time_utc": "2026-12-10T12:09:04+00:00",
   "text": "11 vessels lying at Elefsis Bay anchorage at 12:09 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-10T12:37:36+00:00-215705000-anchoring",
+  "type": "anchoring",
+  "mmsi": 215705000,
+  "name": "HOPE A",
+  "lat": 38.02948166666667,
+  "lon": 23.52139,
+  "time_utc": "2026-12-10T12:37:36+00:00",
+  "text": "HOPE A (tanker) anchored at 2 km off Elefsina at 12:37 UTC."
+ },
+ {
+  "id": "2026-12-10T12:37:36+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-10T12:37:36+00:00",
+  "text": "6 vessels lying at Piraeus anchorage at 12:37 UTC (up 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-10T12:37:36+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-10T12:37:36+00:00",
+  "text": "8 vessels lying at Elefsis Bay anchorage at 12:37 UTC (down 3 since the previous snapshot)."
  }
 ]
