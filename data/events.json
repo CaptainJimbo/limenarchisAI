@@ -1,75 +1,5 @@
 [
  {
-  "id": "2026-12-09T19:24:35+00:00-237562900-arrival",
-  "type": "arrival",
-  "mmsi": 237562900,
-  "name": "AGIOS ELEFTHERIOS IV",
-  "lat": 37.965111666666665,
-  "lon": 23.529258333333335,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "AGIOS ELEFTHERIOS IV (passenger) arrived at Salamina (Paloukia) at 19:24 UTC."
- },
- {
-  "id": "2026-12-09T19:24:35+00:00-237818200-departure",
-  "type": "departure",
-  "mmsi": 237818200,
-  "name": "FANEROMENI",
-  "lat": 37.959920000000004,
-  "lon": 23.53814,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "FANEROMENI (passenger) departed Salamina (Paloukia) at 19:24 UTC, making 6.1 knots."
- },
- {
-  "id": "2026-12-09T19:24:35+00:00-241611000-anchoring",
-  "type": "anchoring",
-  "mmsi": 241611000,
-  "name": "KALIKRATIS",
-  "lat": 37.926141666666666,
-  "lon": 23.560401666666667,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "KALIKRATIS (tanker) anchored at Piraeus anchorage at 19:24 UTC."
- },
- {
-  "id": "2026-12-09T19:24:35+00:00-249078000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 249078000,
-  "name": "SEAPRINCESS",
-  "lat": 37.85733166666667,
-  "lon": 23.54156833333333,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "SEAPRINCESS (tanker) weighed anchor at open water (37.856, 23.533) at 19:24 UTC and is underway at 5.2 knots."
- },
- {
-  "id": "2026-12-09T19:24:35+00:00-636021853-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 636021853,
-  "name": "ALKEA",
-  "lat": 37.71718833333333,
-  "lon": 23.67155166666667,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "ALKEA (tanker) weighed anchor at Piraeus anchorage at 19:24 UTC and is underway at 10.9 knots."
- },
- {
-  "id": "2026-12-09T19:24:35+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "3 vessels lying at Piraeus anchorage at 19:24 UTC (down 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-09T19:24:35+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T19:24:35+00:00",
-  "text": "7 vessels lying at Elefsis Bay anchorage at 19:24 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-09T19:43:42+00:00-237135400-arrival",
   "type": "arrival",
   "mmsi": 237135400,
@@ -6978,5 +6908,55 @@
   "lon": null,
   "time_utc": "2026-12-11T19:05:39+00:00",
   "text": "11 vessels lying at Elefsis Bay anchorage at 19:05 UTC (up 4 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-11T19:26:27+00:00-239710000-departure",
+  "type": "departure",
+  "mmsi": 239710000,
+  "name": "BLUE STAR 1",
+  "lat": 37.9405,
+  "lon": 23.63083333333333,
+  "time_utc": "2026-12-11T19:26:27+00:00",
+  "text": "BLUE STAR 1 (passenger) departed Piraeus at 19:26 UTC, making 10.0 knots."
+ },
+ {
+  "id": "2026-12-11T19:26:27+00:00-240293500-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 240293500,
+  "name": "CHRISTOS XLVII",
+  "lat": 37.97326833333333,
+  "lon": 23.547085,
+  "time_utc": "2026-12-11T19:26:27+00:00",
+  "text": "CHRISTOS XLVII (tug/tow) weighed anchor at Elefsis Bay anchorage at 19:26 UTC and is underway at 5.6 knots."
+ },
+ {
+  "id": "2026-12-11T19:26:27+00:00-241927000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 241927000,
+  "name": "SVS I",
+  "lat": 37.956305,
+  "lon": 23.55731666666667,
+  "time_utc": "2026-12-11T19:26:27+00:00",
+  "text": "SVS I (special craft) weighed anchor at Elefsis Bay anchorage at 19:26 UTC and is underway at 10.5 knots."
+ },
+ {
+  "id": "2026-12-11T19:26:27+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-11T19:26:27+00:00",
+  "text": "5 vessels lying at Piraeus anchorage at 19:26 UTC (down 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-11T19:26:27+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-11T19:26:27+00:00",
+  "text": "9 vessels lying at Elefsis Bay anchorage at 19:26 UTC (down 2 since the previous snapshot)."
  }
 ]
