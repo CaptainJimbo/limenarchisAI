@@ -1,75 +1,5 @@
 [
  {
-  "id": "2026-12-09T22:06:51+00:00-240191100-departure",
-  "type": "departure",
-  "mmsi": 240191100,
-  "name": "GLYKOFILOUSA VIII",
-  "lat": 37.96039,
-  "lon": 23.548068333333333,
-  "time_utc": "2026-12-09T22:06:51+00:00",
-  "text": "GLYKOFILOUSA VIII (passenger) departed Salamina (Paloukia) at 22:06 UTC, making 7.6 knots."
- },
- {
-  "id": "2026-12-09T22:06:51+00:00-241966000-departure",
-  "type": "departure",
-  "mmsi": 241966000,
-  "name": "GAIA",
-  "lat": 37.93987166666667,
-  "lon": 23.629035,
-  "time_utc": "2026-12-09T22:06:51+00:00",
-  "text": "GAIA (special craft) departed Piraeus at 22:06 UTC, making 9.8 knots."
- },
- {
-  "id": "2026-12-09T22:06:51+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T22:06:51+00:00",
-  "text": "3 vessels lying at Piraeus anchorage at 22:06 UTC (up 2 since the previous snapshot)."
- },
- {
-  "id": "2026-12-09T22:06:51+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T22:06:51+00:00",
-  "text": "9 vessels lying at Elefsis Bay anchorage at 22:06 UTC (up 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-09T22:25:29+00:00-239923000-departure",
-  "type": "departure",
-  "mmsi": 239923000,
-  "name": "BLUE STAR NAXOS",
-  "lat": 37.93809,
-  "lon": 23.622326666666666,
-  "time_utc": "2026-12-09T22:25:29+00:00",
-  "text": "BLUE STAR NAXOS (passenger) departed Piraeus at 22:25 UTC, making 11.5 knots."
- },
- {
-  "id": "2026-12-09T22:25:29+00:00-240191100-arrival",
-  "type": "arrival",
-  "mmsi": 240191100,
-  "name": "GLYKOFILOUSA VIII",
-  "lat": 37.96525666666666,
-  "lon": 23.529741666666666,
-  "time_utc": "2026-12-09T22:25:29+00:00",
-  "text": "GLYKOFILOUSA VIII (passenger) arrived at Salamina (Paloukia) at 22:25 UTC."
- },
- {
-  "id": "2026-12-09T22:25:29+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T22:25:29+00:00",
-  "text": "4 vessels lying at Piraeus anchorage at 22:25 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-09T22:43:32+00:00-240031600-departure",
   "type": "departure",
   "mmsi": 240031600,
@@ -7018,5 +6948,55 @@
   "lon": null,
   "time_utc": "2026-12-11T22:06:17+00:00",
   "text": "9 vessels lying at Elefsis Bay anchorage at 22:06 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-11T22:27:23+00:00-240601900-arrival",
+  "type": "arrival",
+  "mmsi": 240601900,
+  "name": "PROTOPOROS XVII",
+  "lat": 37.96516666666666,
+  "lon": 23.529478333333333,
+  "time_utc": "2026-12-11T22:27:23+00:00",
+  "text": "PROTOPOROS XVII (passenger) arrived at Salamina (Paloukia) at 22:27 UTC."
+ },
+ {
+  "id": "2026-12-11T22:27:23+00:00-240949000-arrival",
+  "type": "arrival",
+  "mmsi": 240949000,
+  "name": "M\\T EVIAPETROL III",
+  "lat": 38.0236,
+  "lon": 23.541966666666667,
+  "time_utc": "2026-12-11T22:27:23+00:00",
+  "text": "M\\T EVIAPETROL III (tanker) arrived at Elefsina at 22:27 UTC."
+ },
+ {
+  "id": "2026-12-11T22:27:23+00:00-240949000-anchoring",
+  "type": "anchoring",
+  "mmsi": 240949000,
+  "name": "M\\T EVIAPETROL III",
+  "lat": 38.0236,
+  "lon": 23.541966666666667,
+  "time_utc": "2026-12-11T22:27:23+00:00",
+  "text": "M\\T EVIAPETROL III (tanker) anchored at Elefsina at 22:27 UTC."
+ },
+ {
+  "id": "2026-12-11T22:27:23+00:00-241928000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 241928000,
+  "name": "CAPTAIN VAGGELIS Z",
+  "lat": 38.03267,
+  "lon": 23.50822833333333,
+  "time_utc": "2026-12-11T22:27:23+00:00",
+  "text": "CAPTAIN VAGGELIS Z (tug/tow) weighed anchor at Elefsis Bay anchorage at 22:27 UTC and is underway at 7.5 knots."
+ },
+ {
+  "id": "2026-12-11T22:27:23+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-11T22:27:23+00:00",
+  "text": "5 vessels lying at Elefsis Bay anchorage at 22:27 UTC (down 4 since the previous snapshot)."
  }
 ]
