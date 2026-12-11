@@ -1,85 +1,5 @@
 [
  {
-  "id": "2026-12-09T10:29:06+00:00-237611000-departure",
-  "type": "departure",
-  "mmsi": 237611000,
-  "name": "KYDON PALACE",
-  "lat": 37.90633666666667,
-  "lon": 23.61216166666667,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "KYDON PALACE (passenger) departed Piraeus at 10:29 UTC, making 22.1 knots."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-240188500-departure",
-  "type": "departure",
-  "mmsi": 240188500,
-  "name": "PERLITE",
-  "lat": 38.03856333333333,
-  "lon": 23.52923666666667,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "PERLITE (cargo) departed Elefsina at 10:29 UTC, making 3.1 knots."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-240925000-anchoring",
-  "type": "anchoring",
-  "mmsi": 240925000,
-  "name": "KARAPIPERIS NEW GENE",
-  "lat": 37.95945,
-  "lon": 23.5742,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "KARAPIPERIS NEW GENE (special craft) anchored at 1 km off Perama at 10:29 UTC."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-241802000-departure",
-  "type": "departure",
-  "mmsi": 241802000,
-  "name": "AERO 1 HIGHSPEED",
-  "lat": 37.72284,
-  "lon": 23.340941666666666,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "AERO 1 HIGHSPEED (high-speed craft) departed Piraeus at 10:29 UTC, making 26.2 knots."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-241911000-departure",
-  "type": "departure",
-  "mmsi": 241911000,
-  "name": "CAPTAIN GIANNIS P.",
-  "lat": 38.030591666666666,
-  "lon": 23.551388333333332,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "CAPTAIN GIANNIS P. (special craft) departed Elefsina at 10:29 UTC, making 9.0 knots."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-249180000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 249180000,
-  "name": "DEMETRIOS B",
-  "lat": 37.91215166666667,
-  "lon": 23.58802166666667,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "DEMETRIOS B (cargo) weighed anchor at Piraeus anchorage at 10:29 UTC and is underway at 3.6 knots."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "7 vessels lying at Piraeus anchorage at 10:29 UTC (down 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-09T10:29:06+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-09T10:29:06+00:00",
-  "text": "13 vessels lying at Elefsis Bay anchorage at 10:29 UTC (down 2 since the previous snapshot)."
- },
- {
   "id": "2026-12-09T10:45:16+00:00-census-Piraeus anchorage",
   "type": "anchorage_census",
   "mmsi": null,
@@ -6918,5 +6838,55 @@
   "lon": null,
   "time_utc": "2026-12-11T10:28:21+00:00",
   "text": "11 vessels lying at Elefsis Bay anchorage at 10:28 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-11T10:44:03+00:00-210741000-arrival",
+  "type": "arrival",
+  "mmsi": 210741000,
+  "name": "AERO 4 HIGHSPEED",
+  "lat": 37.26857333333333,
+  "lon": 23.156525,
+  "time_utc": "2026-12-11T10:44:03+00:00",
+  "text": "AERO 4 HIGHSPEED (high-speed craft) arrived at Spetses at 10:44 UTC."
+ },
+ {
+  "id": "2026-12-11T10:44:03+00:00-240188500-arrival",
+  "type": "arrival",
+  "mmsi": 240188500,
+  "name": "PERLITE",
+  "lat": 38.032151666666664,
+  "lon": 23.525718333333334,
+  "time_utc": "2026-12-11T10:44:03+00:00",
+  "text": "PERLITE (cargo) arrived at Elefsina at 10:44 UTC."
+ },
+ {
+  "id": "2026-12-11T10:44:03+00:00-240188500-anchoring",
+  "type": "anchoring",
+  "mmsi": 240188500,
+  "name": "PERLITE",
+  "lat": 38.032151666666664,
+  "lon": 23.525718333333334,
+  "time_utc": "2026-12-11T10:44:03+00:00",
+  "text": "PERLITE (cargo) anchored at Elefsina at 10:44 UTC."
+ },
+ {
+  "id": "2026-12-11T10:44:03+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-11T10:44:03+00:00",
+  "text": "8 vessels lying at Piraeus anchorage at 10:44 UTC (down 2 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-11T10:44:03+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-11T10:44:03+00:00",
+  "text": "10 vessels lying at Elefsis Bay anchorage at 10:44 UTC (down 1 since the previous snapshot)."
  }
 ]
