@@ -1,55 +1,5 @@
 [
  {
-  "id": "2026-12-11T22:27:23+00:00-240601900-arrival",
-  "type": "arrival",
-  "mmsi": 240601900,
-  "name": "PROTOPOROS XVII",
-  "lat": 37.96516666666666,
-  "lon": 23.529478333333333,
-  "time_utc": "2026-12-11T22:27:23+00:00",
-  "text": "PROTOPOROS XVII (passenger) arrived at Salamina (Paloukia) at 22:27 UTC."
- },
- {
-  "id": "2026-12-11T22:27:23+00:00-240949000-arrival",
-  "type": "arrival",
-  "mmsi": 240949000,
-  "name": "M\\T EVIAPETROL III",
-  "lat": 38.0236,
-  "lon": 23.541966666666667,
-  "time_utc": "2026-12-11T22:27:23+00:00",
-  "text": "M\\T EVIAPETROL III (tanker) arrived at Elefsina at 22:27 UTC."
- },
- {
-  "id": "2026-12-11T22:27:23+00:00-240949000-anchoring",
-  "type": "anchoring",
-  "mmsi": 240949000,
-  "name": "M\\T EVIAPETROL III",
-  "lat": 38.0236,
-  "lon": 23.541966666666667,
-  "time_utc": "2026-12-11T22:27:23+00:00",
-  "text": "M\\T EVIAPETROL III (tanker) anchored at Elefsina at 22:27 UTC."
- },
- {
-  "id": "2026-12-11T22:27:23+00:00-241928000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241928000,
-  "name": "CAPTAIN VAGGELIS Z",
-  "lat": 38.03267,
-  "lon": 23.50822833333333,
-  "time_utc": "2026-12-11T22:27:23+00:00",
-  "text": "CAPTAIN VAGGELIS Z (tug/tow) weighed anchor at Elefsis Bay anchorage at 22:27 UTC and is underway at 7.5 knots."
- },
- {
-  "id": "2026-12-11T22:27:23+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-11T22:27:23+00:00",
-  "text": "5 vessels lying at Elefsis Bay anchorage at 22:27 UTC (down 4 since the previous snapshot)."
- },
- {
   "id": "2026-12-11T22:43:58+00:00-240000500-departure",
   "type": "departure",
   "mmsi": 240000500,
@@ -6178,5 +6128,35 @@
   "lon": null,
   "time_utc": "2026-12-13T22:26:10+00:00",
   "text": "6 vessels lying at Piraeus anchorage at 22:26 UTC (down 3 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-13T22:43:22+00:00-237365500-arrival",
+  "type": "arrival",
+  "mmsi": 237365500,
+  "name": "ALEXANDROS M",
+  "lat": 37.96381833333333,
+  "lon": 23.527548333333336,
+  "time_utc": "2026-12-13T22:43:22+00:00",
+  "text": "ALEXANDROS M (passenger) arrived at Salamina (Paloukia) at 22:43 UTC."
+ },
+ {
+  "id": "2026-12-13T22:43:22+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-13T22:43:22+00:00",
+  "text": "2 vessels lying at Piraeus anchorage at 22:43 UTC (down 4 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-13T22:43:22+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-13T22:43:22+00:00",
+  "text": "7 vessels lying at Elefsis Bay anchorage at 22:43 UTC (up 2 since the previous snapshot)."
  }
 ]
