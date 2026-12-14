@@ -1,65 +1,5 @@
 [
  {
-  "id": "2026-12-12T09:07:00+00:00-239056300-arrival",
-  "type": "arrival",
-  "mmsi": 239056300,
-  "name": "ACHAEOS",
-  "lat": 37.944873333333334,
-  "lon": 23.642128333333336,
-  "time_utc": "2026-12-12T09:07:00+00:00",
-  "text": "ACHAEOS (passenger) arrived at Piraeus at 09:07 UTC."
- },
- {
-  "id": "2026-12-12T09:07:00+00:00-239719900-arrival",
-  "type": "arrival",
-  "mmsi": 239719900,
-  "name": "ANTIGONE",
-  "lat": 37.74532,
-  "lon": 23.425426666666667,
-  "time_utc": "2026-12-12T09:07:00+00:00",
-  "text": "ANTIGONE (passenger) arrived at Aegina at 09:07 UTC."
- },
- {
-  "id": "2026-12-12T09:07:00+00:00-240706900-arrival",
-  "type": "arrival",
-  "mmsi": 240706900,
-  "name": "PILOT BOAT PY73",
-  "lat": 37.937875,
-  "lon": 23.626331666666665,
-  "time_utc": "2026-12-12T09:07:00+00:00",
-  "text": "PILOT BOAT PY73 (special craft) arrived at Piraeus at 09:07 UTC."
- },
- {
-  "id": "2026-12-12T09:07:00+00:00-241109000-anchoring",
-  "type": "anchoring",
-  "mmsi": 241109000,
-  "name": "SOUDA",
-  "lat": 37.909635,
-  "lon": 23.100643333333334,
-  "time_utc": "2026-12-12T09:07:00+00:00",
-  "text": "SOUDA (tanker) anchored at open water (37.910, 23.101) at 09:07 UTC."
- },
- {
-  "id": "2026-12-12T09:07:00+00:00-241972000-arrival",
-  "type": "arrival",
-  "mmsi": 241972000,
-  "name": "REA",
-  "lat": 38.035536666666665,
-  "lon": 23.537406666666666,
-  "time_utc": "2026-12-12T09:07:00+00:00",
-  "text": "REA (special craft) arrived at Elefsina at 09:07 UTC."
- },
- {
-  "id": "2026-12-12T09:07:00+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-12T09:07:00+00:00",
-  "text": "5 vessels lying at Piraeus anchorage at 09:07 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-12T09:27:40+00:00-210658000-departure",
   "type": "departure",
   "mmsi": 210658000,
@@ -6378,5 +6318,55 @@
   "lon": null,
   "time_utc": "2026-12-14T08:48:34+00:00",
   "text": "11 vessels lying at Elefsis Bay anchorage at 08:48 UTC (up 4 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-14T09:09:05+00:00-210746000-departure",
+  "type": "departure",
+  "mmsi": 210746000,
+  "name": "AERO 5 HIGHSPEED",
+  "lat": 37.32251,
+  "lon": 23.35245666666667,
+  "time_utc": "2026-12-14T09:09:05+00:00",
+  "text": "AERO 5 HIGHSPEED (high-speed craft) departed Piraeus at 09:09 UTC, making 31.2 knots."
+ },
+ {
+  "id": "2026-12-14T09:09:05+00:00-237021400-departure",
+  "type": "departure",
+  "mmsi": 237021400,
+  "name": "AG NEKTARIOS AIGINAS",
+  "lat": 37.77455166666667,
+  "lon": 23.4269,
+  "time_utc": "2026-12-14T09:09:05+00:00",
+  "text": "AG NEKTARIOS AIGINAS departed Aegina at 09:09 UTC, making 12.9 knots."
+ },
+ {
+  "id": "2026-12-14T09:09:05+00:00-241600000-departure",
+  "type": "departure",
+  "mmsi": 241600000,
+  "name": "PLATYTERA",
+  "lat": 37.94243666666667,
+  "lon": 23.610601666666664,
+  "time_utc": "2026-12-14T09:09:05+00:00",
+  "text": "PLATYTERA (special craft) departed Piraeus at 09:09 UTC, making 4.1 knots."
+ },
+ {
+  "id": "2026-12-14T09:09:05+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-14T09:09:05+00:00",
+  "text": "4 vessels lying at Piraeus anchorage at 09:09 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-14T09:09:05+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-14T09:09:05+00:00",
+  "text": "9 vessels lying at Elefsis Bay anchorage at 09:09 UTC (down 2 since the previous snapshot)."
  }
 ]
