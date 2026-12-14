@@ -1,35 +1,5 @@
 [
  {
-  "id": "2026-12-12T11:05:07+00:00-239719900-arrival",
-  "type": "arrival",
-  "mmsi": 239719900,
-  "name": "ANTIGONE",
-  "lat": 37.94450166666666,
-  "lon": 23.642460000000003,
-  "time_utc": "2026-12-12T11:05:07+00:00",
-  "text": "ANTIGONE (passenger) arrived at Piraeus at 11:05 UTC."
- },
- {
-  "id": "2026-12-12T11:05:07+00:00-240053300-arrival",
-  "type": "arrival",
-  "mmsi": 240053300,
-  "name": "STAVROS N",
-  "lat": 37.96513166666667,
-  "lon": 23.529903333333333,
-  "time_utc": "2026-12-12T11:05:07+00:00",
-  "text": "STAVROS N (passenger) arrived at Salamina (Paloukia) at 11:05 UTC."
- },
- {
-  "id": "2026-12-12T11:05:07+00:00-240558000-arrival",
-  "type": "arrival",
-  "mmsi": 240558000,
-  "name": "NISSOS RODOS",
-  "lat": 37.940933333333334,
-  "lon": 23.625105,
-  "time_utc": "2026-12-12T11:05:07+00:00",
-  "text": "NISSOS RODOS (passenger) arrived at Piraeus at 11:05 UTC."
- },
- {
   "id": "2026-12-12T11:25:42+00:00-237592700-departure",
   "type": "departure",
   "mmsi": 237592700,
@@ -6358,5 +6328,55 @@
   "lon": null,
   "time_utc": "2026-12-14T10:44:47+00:00",
   "text": "3 vessels lying at Elefsis Bay anchorage at 10:44 UTC (down 5 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-14T11:07:20+00:00-240098600-arrival",
+  "type": "arrival",
+  "mmsi": 240098600,
+  "name": "PROTOPOROS XIV",
+  "lat": 37.965199999999996,
+  "lon": 23.529833333333332,
+  "time_utc": "2026-12-14T11:07:20+00:00",
+  "text": "PROTOPOROS XIV (passenger) arrived at Salamina (Paloukia) at 11:07 UTC."
+ },
+ {
+  "id": "2026-12-14T11:07:20+00:00-240376600-departure",
+  "type": "departure",
+  "mmsi": 240376600,
+  "name": "ELEFSIS M 1",
+  "lat": 37.93313333333333,
+  "lon": 23.62103,
+  "time_utc": "2026-12-14T11:07:20+00:00",
+  "text": "ELEFSIS M 1 (special craft) departed Piraeus at 11:07 UTC, making 2.9 knots."
+ },
+ {
+  "id": "2026-12-14T11:07:20+00:00-240922000-arrival",
+  "type": "arrival",
+  "mmsi": 240922000,
+  "name": "PROTUG 17",
+  "lat": 37.93472166666666,
+  "lon": 23.622661666666666,
+  "time_utc": "2026-12-14T11:07:20+00:00",
+  "text": "PROTUG 17 (special craft) arrived at Piraeus at 11:07 UTC."
+ },
+ {
+  "id": "2026-12-14T11:07:20+00:00-241966000-departure",
+  "type": "departure",
+  "mmsi": 241966000,
+  "name": "GAIA",
+  "lat": 38.029181666666666,
+  "lon": 23.521198333333334,
+  "time_utc": "2026-12-14T11:07:20+00:00",
+  "text": "GAIA (special craft) departed Elefsina at 11:07 UTC, making 10.0 knots."
+ },
+ {
+  "id": "2026-12-14T11:07:20+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-14T11:07:20+00:00",
+  "text": "4 vessels lying at Elefsis Bay anchorage at 11:07 UTC (up 1 since the previous snapshot)."
  }
 ]
