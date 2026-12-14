@@ -1,45 +1,5 @@
 [
  {
-  "id": "2026-12-12T22:05:42+00:00-240000500-arrival",
-  "type": "arrival",
-  "mmsi": 240000500,
-  "name": "CHRYSA",
-  "lat": 37.96548333333333,
-  "lon": 23.530066666666666,
-  "time_utc": "2026-12-12T22:05:42+00:00",
-  "text": "CHRYSA (passenger) arrived at Salamina (Paloukia) at 22:05 UTC."
- },
- {
-  "id": "2026-12-12T22:05:42+00:00-240053300-departure",
-  "type": "departure",
-  "mmsi": 240053300,
-  "name": "STAVROS N",
-  "lat": 37.95888333333333,
-  "lon": 23.547325,
-  "time_utc": "2026-12-12T22:05:42+00:00",
-  "text": "STAVROS N (passenger) departed Salamina (Paloukia) at 22:05 UTC, making 6.1 knots."
- },
- {
-  "id": "2026-12-12T22:05:42+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-12T22:05:42+00:00",
-  "text": "9 vessels lying at Piraeus anchorage at 22:05 UTC (up 4 since the previous snapshot)."
- },
- {
-  "id": "2026-12-12T22:05:42+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-12T22:05:42+00:00",
-  "text": "9 vessels lying at Elefsis Bay anchorage at 22:05 UTC (up 3 since the previous snapshot)."
- },
- {
   "id": "2026-12-12T22:43:14+00:00-240000500-departure",
   "type": "departure",
   "mmsi": 240000500,
@@ -6578,5 +6538,35 @@
   "lon": null,
   "time_utc": "2026-12-14T21:43:40+00:00",
   "text": "5 vessels lying at Piraeus anchorage at 21:43 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-14T22:05:52+00:00-241794000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 241794000,
+  "name": "AKTEA II OSRV",
+  "lat": 38.02077166666666,
+  "lon": 23.533486666666665,
+  "time_utc": "2026-12-14T22:05:52+00:00",
+  "text": "AKTEA II OSRV (tanker) weighed anchor at 2 km off Elefsina at 22:05 UTC and is underway at 4.8 knots."
+ },
+ {
+  "id": "2026-12-14T22:05:52+00:00-248551000-anchoring",
+  "type": "anchoring",
+  "mmsi": 248551000,
+  "name": "ADELE",
+  "lat": 37.91043666666667,
+  "lon": 23.106336666666667,
+  "time_utc": "2026-12-14T22:05:52+00:00",
+  "text": "ADELE anchored at open water (37.910, 23.106) at 22:05 UTC."
+ },
+ {
+  "id": "2026-12-14T22:05:52+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-14T22:05:52+00:00",
+  "text": "4 vessels lying at Elefsis Bay anchorage at 22:05 UTC (down 1 since the previous snapshot)."
  }
 ]
