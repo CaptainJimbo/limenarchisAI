@@ -1,55 +1,5 @@
 [
  {
-  "id": "2026-12-12T18:30:35+00:00-239719900-arrival",
-  "type": "arrival",
-  "mmsi": 239719900,
-  "name": "ANTIGONE",
-  "lat": 37.944788333333335,
-  "lon": 23.642001666666665,
-  "time_utc": "2026-12-12T18:30:35+00:00",
-  "text": "ANTIGONE (passenger) arrived at Piraeus at 18:30 UTC."
- },
- {
-  "id": "2026-12-12T18:30:35+00:00-240075800-arrival",
-  "type": "arrival",
-  "mmsi": 240075800,
-  "name": "MICHAIL N",
-  "lat": 37.96548166666666,
-  "lon": 23.530163333333334,
-  "time_utc": "2026-12-12T18:30:35+00:00",
-  "text": "MICHAIL N (passenger) arrived at Salamina (Paloukia) at 18:30 UTC."
- },
- {
-  "id": "2026-12-12T18:30:35+00:00-241939000-anchoring",
-  "type": "anchoring",
-  "mmsi": 241939000,
-  "name": "SIRIOS BULK I",
-  "lat": 37.714108333333336,
-  "lon": 23.443283333333333,
-  "time_utc": "2026-12-12T18:30:35+00:00",
-  "text": "SIRIOS BULK I (cargo) anchored at 4 km off Aegina at 18:30 UTC."
- },
- {
-  "id": "2026-12-12T18:30:35+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-12T18:30:35+00:00",
-  "text": "4 vessels lying at Piraeus anchorage at 18:30 UTC (down 2 since the previous snapshot)."
- },
- {
-  "id": "2026-12-12T18:30:35+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-12T18:30:35+00:00",
-  "text": "6 vessels lying at Elefsis Bay anchorage at 18:30 UTC (down 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-12T18:45:40+00:00-census-Elefsis Bay anchorage",
   "type": "anchorage_census",
   "mmsi": null,
@@ -6568,5 +6518,55 @@
   "lon": null,
   "time_utc": "2026-12-14T18:07:34+00:00",
   "text": "7 vessels lying at Piraeus anchorage at 18:07 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-14T18:30:51+00:00-239617600-departure",
+  "type": "departure",
+  "mmsi": 239617600,
+  "name": "APOSTOLOS M",
+  "lat": 37.963764999999995,
+  "lon": 23.530813333333334,
+  "time_utc": "2026-12-14T18:30:51+00:00",
+  "text": "APOSTOLOS M (passenger) departed Salamina (Paloukia) at 18:30 UTC, making 4.8 knots."
+ },
+ {
+  "id": "2026-12-14T18:30:51+00:00-241803000-arrival",
+  "type": "arrival",
+  "mmsi": 241803000,
+  "name": "AERO 2 HIGHSPEED",
+  "lat": 37.32435666666667,
+  "lon": 23.144365,
+  "time_utc": "2026-12-14T18:30:51+00:00",
+  "text": "AERO 2 HIGHSPEED (high-speed craft) arrived at Porto Heli at 18:30 UTC."
+ },
+ {
+  "id": "2026-12-14T18:30:51+00:00-352001323-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 352001323,
+  "name": "MSC AUBE F",
+  "lat": 37.91321000000001,
+  "lon": 23.586963333333333,
+  "time_utc": "2026-12-14T18:30:51+00:00",
+  "text": "MSC AUBE F (cargo) weighed anchor at Piraeus anchorage at 18:30 UTC and is underway at 3.9 knots."
+ },
+ {
+  "id": "2026-12-14T18:30:51+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-14T18:30:51+00:00",
+  "text": "2 vessels lying at Piraeus anchorage at 18:30 UTC (down 5 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-14T18:30:51+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-14T18:30:51+00:00",
+  "text": "1 vessels lying at Elefsis Bay anchorage at 18:30 UTC (down 4 since the previous snapshot)."
  }
 ]
