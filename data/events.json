@@ -1,55 +1,5 @@
 [
  {
-  "id": "2026-12-13T09:43:26+00:00-239617600-arrival",
-  "type": "arrival",
-  "mmsi": 239617600,
-  "name": "APOSTOLOS M",
-  "lat": 37.96499333333334,
-  "lon": 23.529369999999997,
-  "time_utc": "2026-12-13T09:43:26+00:00",
-  "text": "APOSTOLOS M (passenger) arrived at Salamina (Paloukia) at 09:43 UTC."
- },
- {
-  "id": "2026-12-13T09:43:26+00:00-241803000-arrival",
-  "type": "arrival",
-  "mmsi": 241803000,
-  "name": "AERO 2 HIGHSPEED",
-  "lat": 37.94296333333333,
-  "lon": 23.641341666666666,
-  "time_utc": "2026-12-13T09:43:26+00:00",
-  "text": "AERO 2 HIGHSPEED (high-speed craft) arrived at Piraeus at 09:43 UTC."
- },
- {
-  "id": "2026-12-13T09:43:26+00:00-241804000-departure",
-  "type": "departure",
-  "mmsi": 241804000,
-  "name": "AERO 3 HIGHSPEED",
-  "lat": 37.92157666666667,
-  "lon": 23.54760333333333,
-  "time_utc": "2026-12-13T09:43:26+00:00",
-  "text": "AERO 3 HIGHSPEED (high-speed craft) departed Piraeus at 09:43 UTC, making 30.2 knots."
- },
- {
-  "id": "2026-12-13T09:43:26+00:00-636020668-anchoring",
-  "type": "anchoring",
-  "mmsi": 636020668,
-  "name": "SC MEMPHIS",
-  "lat": 37.900735000000005,
-  "lon": 23.547508333333333,
-  "time_utc": "2026-12-13T09:43:26+00:00",
-  "text": "SC MEMPHIS (cargo) anchored at Piraeus anchorage at 09:43 UTC."
- },
- {
-  "id": "2026-12-13T09:43:26+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-13T09:43:26+00:00",
-  "text": "8 vessels lying at Piraeus anchorage at 09:43 UTC (down 2 since the previous snapshot)."
- },
- {
   "id": "2026-12-13T10:05:46+00:00-210658000-arrival",
   "type": "arrival",
   "mmsi": 210658000,
@@ -6728,5 +6678,65 @@
   "lon": null,
   "time_utc": "2026-12-15T09:30:46+00:00",
   "text": "5 vessels lying at Elefsis Bay anchorage at 09:30 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-15T09:45:59+00:00-239056300-departure",
+  "type": "departure",
+  "mmsi": 239056300,
+  "name": "ACHAEOS",
+  "lat": 37.888601666666666,
+  "lon": 23.575930000000003,
+  "time_utc": "2026-12-15T09:45:59+00:00",
+  "text": "ACHAEOS (passenger) departed Piraeus at 09:45 UTC, making 13.7 knots."
+ },
+ {
+  "id": "2026-12-15T09:45:59+00:00-239719900-arrival",
+  "type": "arrival",
+  "mmsi": 239719900,
+  "name": "ANTIGONE",
+  "lat": 37.745315,
+  "lon": 23.425393333333332,
+  "time_utc": "2026-12-15T09:45:59+00:00",
+  "text": "ANTIGONE (passenger) arrived at Aegina at 09:45 UTC."
+ },
+ {
+  "id": "2026-12-15T09:45:59+00:00-241675000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 241675000,
+  "name": "KOHYLI",
+  "lat": 38.035005,
+  "lon": 23.520016666666667,
+  "time_utc": "2026-12-15T09:45:59+00:00",
+  "text": "KOHYLI (tanker) weighed anchor at Elefsis Bay anchorage at 09:45 UTC and is underway at 8.1 knots."
+ },
+ {
+  "id": "2026-12-15T09:45:59+00:00-241804000-departure",
+  "type": "departure",
+  "mmsi": 241804000,
+  "name": "AERO 3 HIGHSPEED",
+  "lat": 37.82451666666667,
+  "lon": 23.500598333333336,
+  "time_utc": "2026-12-15T09:45:59+00:00",
+  "text": "AERO 3 HIGHSPEED (high-speed craft) departed Piraeus at 09:45 UTC, making 28.6 knots."
+ },
+ {
+  "id": "2026-12-15T09:45:59+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-15T09:45:59+00:00",
+  "text": "1 vessels lying at Piraeus anchorage at 09:45 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-15T09:45:59+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-15T09:45:59+00:00",
+  "text": "8 vessels lying at Elefsis Bay anchorage at 09:45 UTC (up 3 since the previous snapshot)."
  }
 ]
