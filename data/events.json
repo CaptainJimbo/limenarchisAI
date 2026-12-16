@@ -1,95 +1,5 @@
 [
  {
-  "id": "2026-12-14T05:31:48+00:00-237123700-departure",
-  "type": "departure",
-  "mmsi": 237123700,
-  "name": "PROTUG 10",
-  "lat": 37.93691666666667,
-  "lon": 23.621385,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "PROTUG 10 (special craft) departed Piraeus at 05:31 UTC, making 4.4 knots."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-237932700-departure",
-  "type": "departure",
-  "mmsi": 237932700,
-  "name": "ATHINA P",
-  "lat": 37.96299666666666,
-  "lon": 23.532318333333333,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "ATHINA P (passenger) departed Salamina (Paloukia) at 05:31 UTC, making 6.6 knots."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-239056300-departure",
-  "type": "departure",
-  "mmsi": 239056300,
-  "name": "ACHAEOS",
-  "lat": 37.93781333333333,
-  "lon": 23.620953333333333,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "ACHAEOS (passenger) departed Piraeus at 05:31 UTC, making 13.0 knots."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-239923000-departure",
-  "type": "departure",
-  "mmsi": 239923000,
-  "name": "BLUE STAR NAXOS",
-  "lat": 37.75337666666667,
-  "lon": 23.662398333333332,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "BLUE STAR NAXOS (passenger) departed Piraeus at 05:31 UTC, making 22.3 knots."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-239924000-departure",
-  "type": "departure",
-  "mmsi": 239924000,
-  "name": "BLUE STAR PAROS",
-  "lat": 37.945816666666666,
-  "lon": 23.638183333333334,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "BLUE STAR PAROS (passenger) departed Piraeus at 05:31 UTC, making 7.0 knots."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-240804100-arrival",
-  "type": "arrival",
-  "mmsi": 240804100,
-  "name": "ORION IV",
-  "lat": 37.96524,
-  "lon": 23.529753333333336,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "ORION IV (passenger) arrived at Salamina (Paloukia) at 05:31 UTC."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-240949000-anchoring",
-  "type": "anchoring",
-  "mmsi": 240949000,
-  "name": "M\\T EVIAPETROL III",
-  "lat": 38.02328333333333,
-  "lon": 23.54025,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "M\\T EVIAPETROL III (tanker) anchored at Elefsina at 05:31 UTC."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "9 vessels lying at Piraeus anchorage at 05:31 UTC (down 3 since the previous snapshot)."
- },
- {
-  "id": "2026-12-14T05:31:48+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-14T05:31:48+00:00",
-  "text": "6 vessels lying at Elefsis Bay anchorage at 05:31 UTC (down 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-14T05:47:26+00:00-237123700-arrival",
   "type": "arrival",
   "mmsi": 237123700,
@@ -6338,5 +6248,25 @@
   "lon": null,
   "time_utc": "2026-12-16T05:24:40+00:00",
   "text": "6 vessels lying at Elefsis Bay anchorage at 05:24 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-16T05:43:33+00:00-240804100-arrival",
+  "type": "arrival",
+  "mmsi": 240804100,
+  "name": "ORION IV",
+  "lat": 37.965875,
+  "lon": 23.530755,
+  "time_utc": "2026-12-16T05:43:33+00:00",
+  "text": "ORION IV (passenger) arrived at Salamina (Paloukia) at 05:43 UTC."
+ },
+ {
+  "id": "2026-12-16T05:43:33+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-16T05:43:33+00:00",
+  "text": "5 vessels lying at Piraeus anchorage at 05:43 UTC (up 1 since the previous snapshot)."
  }
 ]
