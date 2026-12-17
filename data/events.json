@@ -1,85 +1,5 @@
 [
  {
-  "id": "2026-12-15T13:45:00+00:00-210746000-departure",
-  "type": "departure",
-  "mmsi": 210746000,
-  "name": "AERO 5 HIGHSPEED",
-  "lat": 37.53082,
-  "lon": 23.423833333333334,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "AERO 5 HIGHSPEED (high-speed craft) departed Spetses at 13:45 UTC, making 28.4 knots."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-240672000-departure",
-  "type": "departure",
-  "mmsi": 240672000,
-  "name": "BLUE STAR CHIOS",
-  "lat": 37.94067,
-  "lon": 23.630173333333335,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "BLUE STAR CHIOS (passenger) departed Piraeus at 13:45 UTC, making 4.0 knots."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-241370000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241370000,
-  "name": "AGONISTIS",
-  "lat": 38.00281666666667,
-  "lon": 23.54404333333333,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "AGONISTIS (special craft) weighed anchor at Elefsis Bay anchorage at 13:45 UTC and is underway at 6.0 knots."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-241442000-anchoring",
-  "type": "anchoring",
-  "mmsi": 241442000,
-  "name": "PANTANASSA",
-  "lat": 38.03600333333333,
-  "lon": 23.513755,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "PANTANASSA (special craft) anchored at Elefsis Bay anchorage at 13:45 UTC."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-241597000-anchoring",
-  "type": "anchoring",
-  "mmsi": 241597000,
-  "name": "VASILIKI",
-  "lat": 38.02495,
-  "lon": 23.579766666666668,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "VASILIKI (tanker) anchored at 4 km off Elefsina at 13:45 UTC."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-538009811-anchoring",
-  "type": "anchoring",
-  "mmsi": 538009811,
-  "name": "MAROUDIO",
-  "lat": 37.878845,
-  "lon": 23.550908333333332,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "MAROUDIO (cargo) anchored at Piraeus anchorage at 13:45 UTC."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "2 vessels lying at Piraeus anchorage at 13:45 UTC (up 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-15T13:45:00+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-15T13:45:00+00:00",
-  "text": "10 vessels lying at Elefsis Bay anchorage at 13:45 UTC (down 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-15T14:07:34+00:00-240819200-departure",
   "type": "departure",
   "mmsi": 240819200,
@@ -5688,5 +5608,45 @@
   "lon": null,
   "time_utc": "2026-12-17T13:43:35+00:00",
   "text": "12 vessels lying at Piraeus anchorage at 13:43 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-17T14:05:38+00:00-209056000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 209056000,
+  "name": "MSC NORDIC F",
+  "lat": 37.90085666666666,
+  "lon": 23.560828333333333,
+  "time_utc": "2026-12-17T14:05:38+00:00",
+  "text": "MSC NORDIC F (cargo) weighed anchor at Piraeus anchorage at 14:05 UTC and is underway at 6.5 knots."
+ },
+ {
+  "id": "2026-12-17T14:05:38+00:00-241794000-arrival",
+  "type": "arrival",
+  "mmsi": 241794000,
+  "name": "AKTEA II OSRV",
+  "lat": 38.031818333333334,
+  "lon": 23.526948333333333,
+  "time_utc": "2026-12-17T14:05:38+00:00",
+  "text": "AKTEA II OSRV (tanker) arrived at Elefsina at 14:05 UTC."
+ },
+ {
+  "id": "2026-12-17T14:05:38+00:00-241794000-anchoring",
+  "type": "anchoring",
+  "mmsi": 241794000,
+  "name": "AKTEA II OSRV",
+  "lat": 38.031818333333334,
+  "lon": 23.526948333333333,
+  "time_utc": "2026-12-17T14:05:38+00:00",
+  "text": "AKTEA II OSRV (tanker) anchored at Elefsina at 14:05 UTC."
+ },
+ {
+  "id": "2026-12-17T14:05:38+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-17T14:05:38+00:00",
+  "text": "11 vessels lying at Piraeus anchorage at 14:05 UTC (down 1 since the previous snapshot)."
  }
 ]
