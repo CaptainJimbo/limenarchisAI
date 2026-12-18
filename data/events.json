@@ -1,55 +1,5 @@
 [
  {
-  "id": "2026-12-16T06:44:43+00:00-237040100-departure",
-  "type": "departure",
-  "mmsi": 237040100,
-  "name": "ELENI",
-  "lat": 37.77449166666667,
-  "lon": 23.423926666666667,
-  "time_utc": "2026-12-16T06:44:43+00:00",
-  "text": "ELENI (passenger) departed Aegina at 06:44 UTC, making 11.1 knots."
- },
- {
-  "id": "2026-12-16T06:44:43+00:00-248108000-anchoring",
-  "type": "anchoring",
-  "mmsi": 248108000,
-  "name": "MARFA",
-  "lat": 37.877485,
-  "lon": 23.520251666666663,
-  "time_utc": "2026-12-16T06:44:43+00:00",
-  "text": "MARFA anchored at open water (37.877, 23.520) at 06:44 UTC."
- },
- {
-  "id": "2026-12-16T06:44:43+00:00-538003930-anchoring",
-  "type": "anchoring",
-  "mmsi": 538003930,
-  "name": "SEA BRAVE",
-  "lat": 37.889336666666665,
-  "lon": 23.552086666666664,
-  "time_utc": "2026-12-16T06:44:43+00:00",
-  "text": "SEA BRAVE anchored at Piraeus anchorage at 06:44 UTC."
- },
- {
-  "id": "2026-12-16T06:44:43+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-16T06:44:43+00:00",
-  "text": "3 vessels lying at Piraeus anchorage at 06:44 UTC (up 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-16T06:44:43+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-16T06:44:43+00:00",
-  "text": "6 vessels lying at Elefsis Bay anchorage at 06:44 UTC (up 3 since the previous snapshot)."
- },
- {
   "id": "2026-12-16T07:06:09+00:00-237746400-arrival",
   "type": "arrival",
   "mmsi": 237746400,
@@ -5868,5 +5818,65 @@
   "lon": null,
   "time_utc": "2026-12-18T06:32:39+00:00",
   "text": "9 vessels lying at Elefsis Bay anchorage at 06:32 UTC (up 4 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-18T06:46:08+00:00-239719900-departure",
+  "type": "departure",
+  "mmsi": 239719900,
+  "name": "ANTIGONE",
+  "lat": 37.74546833333333,
+  "lon": 23.423206666666665,
+  "time_utc": "2026-12-18T06:46:08+00:00",
+  "text": "ANTIGONE (passenger) departed Piraeus at 06:46 UTC, making 6.7 knots."
+ },
+ {
+  "id": "2026-12-18T06:46:08+00:00-240601900-arrival",
+  "type": "arrival",
+  "mmsi": 240601900,
+  "name": "PROTOPOROS XVII",
+  "lat": 37.96391166666667,
+  "lon": 23.526374999999998,
+  "time_utc": "2026-12-18T06:46:08+00:00",
+  "text": "PROTOPOROS XVII (passenger) arrived at Salamina (Paloukia) at 06:46 UTC."
+ },
+ {
+  "id": "2026-12-18T06:46:08+00:00-240897000-arrival",
+  "type": "arrival",
+  "mmsi": 240897000,
+  "name": "AEGEAN ACE",
+  "lat": 37.94600333333334,
+  "lon": 23.636955,
+  "time_utc": "2026-12-18T06:46:08+00:00",
+  "text": "AEGEAN ACE (tanker) arrived at Piraeus at 06:46 UTC."
+ },
+ {
+  "id": "2026-12-18T06:46:08+00:00-241611000-weighed_anchor",
+  "type": "weighed_anchor",
+  "mmsi": 241611000,
+  "name": "KALIKRATIS",
+  "lat": 37.89426666666667,
+  "lon": 23.546331666666667,
+  "time_utc": "2026-12-18T06:46:08+00:00",
+  "text": "KALIKRATIS (tanker) weighed anchor at Piraeus anchorage at 06:46 UTC and is underway at 7.3 knots."
+ },
+ {
+  "id": "2026-12-18T06:46:08+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-18T06:46:08+00:00",
+  "text": "6 vessels lying at Piraeus anchorage at 06:46 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-18T06:46:08+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-18T06:46:08+00:00",
+  "text": "10 vessels lying at Elefsis Bay anchorage at 06:46 UTC (up 1 since the previous snapshot)."
  }
 ]
