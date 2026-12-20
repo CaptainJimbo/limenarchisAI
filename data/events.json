@@ -1,45 +1,5 @@
 [
  {
-  "id": "2026-12-18T17:43:53+00:00-240708000-departure",
-  "type": "departure",
-  "mmsi": 240708000,
-  "name": "AEGEAN III",
-  "lat": 37.89209,
-  "lon": 23.36188333333333,
-  "time_utc": "2026-12-18T17:43:53+00:00",
-  "text": "AEGEAN III (tanker) departed Elefsina at 17:43 UTC, making 9.9 knots."
- },
- {
-  "id": "2026-12-18T17:43:53+00:00-240897000-departure",
-  "type": "departure",
-  "mmsi": 240897000,
-  "name": "AEGEAN ACE",
-  "lat": 37.946715000000005,
-  "lon": 23.593598333333333,
-  "time_utc": "2026-12-18T17:43:53+00:00",
-  "text": "AEGEAN ACE (tanker) departed Piraeus at 17:43 UTC, making 8.6 knots."
- },
- {
-  "id": "2026-12-18T17:43:53+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-18T17:43:53+00:00",
-  "text": "4 vessels lying at Piraeus anchorage at 17:43 UTC (down 3 since the previous snapshot)."
- },
- {
-  "id": "2026-12-18T17:43:53+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-18T17:43:53+00:00",
-  "text": "1 vessels lying at Elefsis Bay anchorage at 17:43 UTC (down 3 since the previous snapshot)."
- },
- {
   "id": "2026-12-18T18:07:09+00:00-239056300-departure",
   "type": "departure",
   "mmsi": 239056300,
@@ -2908,5 +2868,35 @@
   "lon": null,
   "time_utc": "2026-12-20T17:27:43+00:00",
   "text": "4 vessels lying at Piraeus anchorage at 17:27 UTC (down 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-20T17:45:03+00:00-241006000-anchoring",
+  "type": "anchoring",
+  "mmsi": 241006000,
+  "name": "ELIN POSEIDON",
+  "lat": 38.01199,
+  "lon": 23.547663333333333,
+  "time_utc": "2026-12-20T17:45:03+00:00",
+  "text": "ELIN POSEIDON anchored at 3 km off Elefsina at 17:45 UTC."
+ },
+ {
+  "id": "2026-12-20T17:45:03+00:00-241850000-anchoring",
+  "type": "anchoring",
+  "mmsi": 241850000,
+  "name": "MYKONOS III",
+  "lat": 38.033426666666664,
+  "lon": 23.531485,
+  "time_utc": "2026-12-20T17:45:03+00:00",
+  "text": "MYKONOS III (cargo) anchored at Elefsina at 17:45 UTC."
+ },
+ {
+  "id": "2026-12-20T17:45:03+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-20T17:45:03+00:00",
+  "text": "5 vessels lying at Elefsis Bay anchorage at 17:45 UTC (up 2 since the previous snapshot)."
  }
 ]
