@@ -1,45 +1,5 @@
 [
  {
-  "id": "2026-12-19T13:24:16+00:00-241087000-arrival",
-  "type": "arrival",
-  "mmsi": 241087000,
-  "name": "BLUE STAR DELOS",
-  "lat": 37.946893333333335,
-  "lon": 23.640296666666664,
-  "time_utc": "2026-12-19T13:24:16+00:00",
-  "text": "BLUE STAR DELOS (passenger) arrived at Piraeus at 13:24 UTC."
- },
- {
-  "id": "2026-12-19T13:24:16+00:00-241600000-arrival",
-  "type": "arrival",
-  "mmsi": 241600000,
-  "name": "PLATYTERA",
-  "lat": 38.035113333333335,
-  "lon": 23.536778333333334,
-  "time_utc": "2026-12-19T13:24:16+00:00",
-  "text": "PLATYTERA (special craft) arrived at Elefsina at 13:24 UTC."
- },
- {
-  "id": "2026-12-19T13:24:16+00:00-241750000-weighed_anchor",
-  "type": "weighed_anchor",
-  "mmsi": 241750000,
-  "name": "SEAVEN HOPE",
-  "lat": 38.02721666666666,
-  "lon": 23.511916666666664,
-  "time_utc": "2026-12-19T13:24:16+00:00",
-  "text": "SEAVEN HOPE (tanker) weighed anchor at Elefsis Bay anchorage at 13:24 UTC and is underway at 6.6 knots."
- },
- {
-  "id": "2026-12-19T13:24:16+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-19T13:24:16+00:00",
-  "text": "9 vessels lying at Piraeus anchorage at 13:24 UTC (down 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-19T13:43:54+00:00-237040100-departure",
   "type": "departure",
   "mmsi": 237040100,
@@ -3498,5 +3458,35 @@
   "lon": null,
   "time_utc": "2026-12-21T13:05:56+00:00",
   "text": "5 vessels lying at Elefsis Bay anchorage at 13:05 UTC (up 1 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-21T13:25:11+00:00-239056300-departure",
+  "type": "departure",
+  "mmsi": 239056300,
+  "name": "ACHAEOS",
+  "lat": 37.93837833333334,
+  "lon": 23.622850000000003,
+  "time_utc": "2026-12-21T13:25:11+00:00",
+  "text": "ACHAEOS (passenger) departed Piraeus at 13:25 UTC, making 10.3 knots."
+ },
+ {
+  "id": "2026-12-21T13:25:11+00:00-241087000-arrival",
+  "type": "arrival",
+  "mmsi": 241087000,
+  "name": "BLUE STAR DELOS",
+  "lat": 37.94690833333333,
+  "lon": 23.64031333333333,
+  "time_utc": "2026-12-21T13:25:11+00:00",
+  "text": "BLUE STAR DELOS (passenger) arrived at Piraeus at 13:25 UTC."
+ },
+ {
+  "id": "2026-12-21T13:25:11+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-21T13:25:11+00:00",
+  "text": "6 vessels lying at Elefsis Bay anchorage at 13:25 UTC (up 1 since the previous snapshot)."
  }
 ]
