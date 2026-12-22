@@ -1,25 +1,5 @@
 [
  {
-  "id": "2026-12-20T20:45:37+00:00-239532100-arrival",
-  "type": "arrival",
-  "mmsi": 239532100,
-  "name": "GEORGIOS",
-  "lat": 37.96566333333333,
-  "lon": 23.53063,
-  "time_utc": "2026-12-20T20:45:37+00:00",
-  "text": "GEORGIOS (passenger) arrived at Salamina (Paloukia) at 20:45 UTC."
- },
- {
-  "id": "2026-12-20T20:45:37+00:00-240685000-departure",
-  "type": "departure",
-  "mmsi": 240685000,
-  "name": "ELYROS",
-  "lat": 37.80437666666667,
-  "lon": 23.613531666666667,
-  "time_utc": "2026-12-20T20:45:37+00:00",
-  "text": "ELYROS (passenger) departed Piraeus at 20:45 UTC, making 20.3 knots."
- },
- {
   "id": "2026-12-20T21:05:44+00:00-239005400-arrival",
   "type": "arrival",
   "mmsi": 239005400,
@@ -6098,5 +6078,25 @@
   "lon": 23.569721666666666,
   "time_utc": "2026-12-22T20:43:49+00:00",
   "text": "CMA CGM WEST (cargo) weighed anchor at Piraeus anchorage at 20:43 UTC and is underway at 3.5 knots."
+ },
+ {
+  "id": "2026-12-22T21:05:24+00:00-237365500-departure",
+  "type": "departure",
+  "mmsi": 237365500,
+  "name": "ALEXANDROS M",
+  "lat": 37.96037333333334,
+  "lon": 23.545861666666667,
+  "time_utc": "2026-12-22T21:05:24+00:00",
+  "text": "ALEXANDROS M (passenger) departed Salamina (Paloukia) at 21:05 UTC, making 6.1 knots."
+ },
+ {
+  "id": "2026-12-22T21:05:24+00:00-census-Elefsis Bay anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Elefsis Bay anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-22T21:05:24+00:00",
+  "text": "7 vessels lying at Elefsis Bay anchorage at 21:05 UTC (down 3 since the previous snapshot)."
  }
 ]
