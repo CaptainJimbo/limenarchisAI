@@ -10,14 +10,34 @@
   "text": "UNDICI (pleasure) is stationary at 4 km off Piraeus."
  },
  {
+  "id": "status-237829800",
+  "type": "vessel_status",
+  "mmsi": 237829800,
+  "name": "AGIOS NIKOLAOS",
+  "lat": 38.022333333333336,
+  "lon": 23.57501166666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AGIOS NIKOLAOS (tanker) is stationary at 3 km off Elefsina. Reported destination: PERIOCHI."
+ },
+ {
+  "id": "status-237838900",
+  "type": "vessel_status",
+  "mmsi": 237838900,
+  "name": "IONIA",
+  "lat": 37.93801333333333,
+  "lon": 23.685850000000002,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "IONIA (sailing) is stationary at 4 km off Piraeus."
+ },
+ {
   "id": "status-239056300",
   "type": "vessel_status",
   "mmsi": 239056300,
   "name": "ACHAEOS",
-  "lat": 37.77713666666667,
-  "lon": 23.429646666666667,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "ACHAEOS (passenger) is underway at 14 knots near 3 km off Souvala, heading southwest. Reported destination: PIRAEUS SARONIKOS."
+  "lat": 37.74522666666667,
+  "lon": 23.424633333333336,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ACHAEOS (passenger) is stationary at Aegina. Reported destination: PIRAEUS SARONIKOS."
  },
  {
   "id": "status-239998600",
@@ -30,23 +50,13 @@
   "text": "ACCORD (tanker) is underway at 6 knots near open water (37.881, 23.394), heading southeast. Reported destination: ELEFSIS."
  },
  {
-  "id": "status-240205400",
-  "type": "vessel_status",
-  "mmsi": 240205400,
-  "name": "KALLIOPI G",
-  "lat": 37.95843333333333,
-  "lon": 23.611013333333336,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "KALLIOPI G (tanker) is stationary at 3 km off Piraeus. Reported destination: PIRAEUS."
- },
- {
   "id": "status-240490800",
   "type": "vessel_status",
   "mmsi": 240490800,
   "name": "ECODIAMOND",
-  "lat": 37.94491333333334,
-  "lon": 23.614916666666666,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.94491666666667,
+  "lon": 23.614978333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ECODIAMOND (tanker) is stationary at 2 km off Piraeus. Reported destination: PERIOXI."
  },
  {
@@ -74,9 +84,9 @@
   "type": "vessel_status",
   "mmsi": 241011000,
   "name": "CHRISTOS XXI",
-  "lat": 38.02894,
-  "lon": 23.595555,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 38.028945,
+  "lon": 23.59555,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "CHRISTOS XXI (special craft) is stationary at 5 km off Elefsina. Reported destination: PIRAEUS."
  },
  {
@@ -88,16 +98,6 @@
   "lon": 23.086663333333334,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "CHRYSI (special craft) is stationary at 7 km off Corinth Canal (Isthmia). Reported destination: AGIOI THEODOROI."
- },
- {
-  "id": "status-241590000",
-  "type": "vessel_status",
-  "mmsi": 241590000,
-  "name": "ERMIONI",
-  "lat": 37.920653333333334,
-  "lon": 23.053821666666668,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ERMIONI (special craft) is stationary at 4 km off Corinth Canal (Isthmia). Reported destination: AGIOI THEODOROI."
  },
  {
   "id": "status-241597000",
@@ -114,9 +114,9 @@
   "type": "vessel_status",
   "mmsi": 241802000,
   "name": "AERO 1 HIGHSPEED",
-  "lat": 37.95377666666666,
-  "lon": 23.550113333333336,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.953786666666666,
+  "lon": 23.550105,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "AERO 1 HIGHSPEED (high-speed craft) is stationary at 2 km off Perama. Reported destination: NAFPIGEIA SALAMINOS."
  },
  {
@@ -124,10 +124,10 @@
   "type": "vessel_status",
   "mmsi": 241803000,
   "name": "AERO 2 HIGHSPEED",
-  "lat": 37.88947666666666,
-  "lon": 23.574573333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "AERO 2 HIGHSPEED (high-speed craft) is underway at 29 knots near Piraeus anchorage, heading southwest. Reported destination: SARONIKOS."
+  "lat": 37.764826666666664,
+  "lon": 23.413911666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AERO 2 HIGHSPEED (high-speed craft) is underway at 29 knots near 2 km off Aegina, heading south. Reported destination: SARONIKOS."
  },
  {
   "id": "status-241972000",
@@ -140,73 +140,33 @@
   "text": "REA (special craft) is stationary at Elefsis Bay anchorage. Reported destination: PIRAEUS."
  },
  {
-  "id": "status-319205800",
-  "type": "vessel_status",
-  "mmsi": 319205800,
-  "name": "AROHA",
-  "lat": 37.93208833333333,
-  "lon": 23.64715,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "AROHA (pleasure) is stationary at Piraeus. Reported destination: CRUISING."
- },
- {
-  "id": "status-538070955",
-  "type": "vessel_status",
-  "mmsi": 538070955,
-  "name": "EROSSEA",
-  "lat": 37.86256166666667,
-  "lon": 23.742956666666664,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "EROSSEA (pleasure) is underway at 1 knots near open water (37.863, 23.743)."
- },
- {
   "id": "status-232014927",
   "type": "vessel_status",
   "mmsi": 232014927,
   "name": "YOUNAN",
-  "lat": 37.931155,
-  "lon": 23.683363333333332,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.93115,
+  "lon": 23.683351666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "YOUNAN (pleasure) is stationary at 4 km off Piraeus."
- },
- {
-  "id": "status-237933900",
-  "type": "vessel_status",
-  "mmsi": 237933900,
-  "name": "PANAGIA KOIMISIS",
-  "lat": 37.96131666666667,
-  "lon": 23.568578333333335,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "PANAGIA KOIMISIS is stationary at Perama. Reported destination: FANEROMENI-MEGARA."
  },
  {
   "id": "status-239719900",
   "type": "vessel_status",
   "mmsi": 239719900,
   "name": "ANTIGONE",
-  "lat": 37.843435,
-  "lon": 23.52987166666667,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "ANTIGONE (passenger) is underway at 12 knots near open water (37.843, 23.530), heading northeast. Reported destination: ARGOSARONIKOS."
- },
- {
-  "id": "status-240496900",
-  "type": "vessel_status",
-  "mmsi": 240496900,
-  "name": "LION FISH",
-  "lat": 37.931711666666665,
-  "lon": 23.684645,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "LION FISH (pleasure) is stationary at 4 km off Piraeus."
+  "lat": 37.90608833333333,
+  "lon": 23.584505,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ANTIGONE (passenger) is underway at 12 knots near Piraeus anchorage, heading northeast. Reported destination: ARGOSARONIKOS."
  },
  {
   "id": "status-240752600",
   "type": "vessel_status",
   "mmsi": 240752600,
   "name": "ALEXANDRA G",
-  "lat": 37.958465000000004,
-  "lon": 23.611483333333336,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.95845333333333,
+  "lon": 23.61146,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ALEXANDRA G (tanker) is stationary at 3 km off Piraeus. Reported destination: PIRAEUS."
  },
  {
@@ -224,9 +184,9 @@
   "type": "vessel_status",
   "mmsi": 244690035,
   "name": "BONTEKONING",
-  "lat": 37.91406333333334,
+  "lat": 37.91407,
   "lon": 23.703788333333332,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "BONTEKONING (sailing) is stationary at 7 km off Piraeus. Reported destination: ATHENE."
  },
  {
@@ -240,33 +200,33 @@
   "text": "MY PLEIADES is moored at 4 km off Piraeus. Reported destination: FLISVOS MARINA."
  },
  {
-  "id": "status-239864200",
-  "type": "vessel_status",
-  "mmsi": 239864200,
-  "name": "ECOSPIRIT",
-  "lat": 37.94503833333333,
-  "lon": 23.614878333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ECOSPIRIT is moored at 2 km off Piraeus. Reported destination: PERIOCHI."
- },
- {
   "id": "status-240593700",
   "type": "vessel_status",
   "mmsi": 240593700,
   "name": "PROTUG 40",
-  "lat": 38.03117333333333,
-  "lon": 23.542886666666668,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "PROTUG 40 (special craft) is underway at 1 knots near Elefsina, heading west. Reported destination: TOWING.ASTERN."
+  "lat": 38.03120833333333,
+  "lon": 23.542041666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PROTUG 40 (special craft) is underway at 1 knots near Elefsina, heading northwest. Reported destination: TOWING.ASTERN."
+ },
+ {
+  "id": "status-241804000",
+  "type": "vessel_status",
+  "mmsi": 241804000,
+  "name": "AERO 3 HIGHSPEED",
+  "lat": 37.94278666666666,
+  "lon": 23.642341666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AERO 3 HIGHSPEED (high-speed craft) is moored at Piraeus. Reported destination: SARONIKOS."
  },
  {
   "id": "status-319505000",
   "type": "vessel_status",
   "mmsi": 319505000,
   "name": "SEVEN S",
-  "lat": 37.93222333333333,
-  "lon": 23.682153333333336,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.93225333333333,
+  "lon": 23.68216333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "SEVEN S (pleasure) is stationary at 4 km off Piraeus. Reported destination: FLISVOS MARINA."
  },
  {
@@ -294,9 +254,9 @@
   "type": "vessel_status",
   "mmsi": 341166001,
   "name": "TO CALLISTO",
-  "lat": 37.960476666666665,
-  "lon": 23.575643333333336,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.96048166666667,
+  "lon": 23.575623333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "TO CALLISTO (passenger) is stationary at 1 km off Perama. Reported destination: PIRAEUS."
  },
  {
@@ -330,23 +290,13 @@
   "text": "STRATOS (special craft) is stationary at 5 km off Elefsina. Reported destination: PIRAEUS."
  },
  {
-  "id": "status-319054400",
-  "type": "vessel_status",
-  "mmsi": 319054400,
-  "name": "I NOVA",
-  "lat": 37.931841666666664,
-  "lon": 23.650295000000003,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "I NOVA (pleasure) is moored at Piraeus. Reported destination: MARINAZEA."
- },
- {
   "id": "status-241911000",
   "type": "vessel_status",
   "mmsi": 241911000,
   "name": "CAPTAIN GIANNIS P.",
-  "lat": 37.93869333333334,
-  "lon": 23.634203333333335,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.938608333333335,
+  "lon": 23.634441666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "CAPTAIN GIANNIS P. (special craft) is stationary at Piraeus. Reported destination: GRPIR."
  },
  {
@@ -354,10 +304,10 @@
   "type": "vessel_status",
   "mmsi": 240042300,
   "name": "PROTOPOROS XIII",
-  "lat": 37.96411666666667,
-  "lon": 23.531133333333333,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "PROTOPOROS XIII (passenger) is underway at 5 knots near Salamina (Paloukia), heading northwest."
+  "lat": 37.95911666666667,
+  "lon": 23.54355,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PROTOPOROS XIII (passenger) is underway at 8 knots near 1 km off Salamina (Paloukia), heading east."
  },
  {
   "id": "status-239378300",
@@ -378,6 +328,16 @@
   "lon": 23.669361666666667,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "FATSA (pleasure) is moored at 3 km off Piraeus. Reported destination: ATHENS MARINA."
+ },
+ {
+  "id": "status-241384000",
+  "type": "vessel_status",
+  "mmsi": 241384000,
+  "name": "MILOS_AT_SEA",
+  "lat": 37.933461666666666,
+  "lon": 23.679723333333335,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MILOS_AT_SEA (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS MARINA."
  },
  {
   "id": "status-241213000",
@@ -404,19 +364,19 @@
   "type": "vessel_status",
   "mmsi": 240098600,
   "name": "PROTOPOROS XIV",
-  "lat": 37.96511666666667,
-  "lon": 23.529600000000002,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "PROTOPOROS XIV (passenger) is stationary at Salamina (Paloukia). Reported destination: PALOUKIA - PERAMA."
+  "lat": 37.96383333333333,
+  "lon": 23.555466666666668,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PROTOPOROS XIV (passenger) is stationary at 1 km off Perama. Reported destination: PALOUKIA - PERAMA."
  },
  {
   "id": "status-339000037",
   "type": "vessel_status",
   "mmsi": 339000037,
   "name": "INFINITY",
-  "lat": 37.931345,
-  "lon": 23.649561666666667,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.93134166666667,
+  "lon": 23.649555000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "INFINITY (pleasure) is stationary at Piraeus. Reported destination: ZEA."
  },
  {
@@ -430,23 +390,23 @@
   "text": "SARAH (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS."
  },
  {
-  "id": "status-241955000",
+  "id": "status-256003488",
   "type": "vessel_status",
-  "mmsi": 241955000,
-  "name": "NINO",
-  "lat": 37.93015166666667,
-  "lon": 23.684486666666665,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "NINO (pleasure) is moored at 4 km off Piraeus. Reported destination: PORTOHELI."
+  "mmsi": 256003488,
+  "name": "PANAGIA RODON TO AMA",
+  "lat": 37.93203666666667,
+  "lon": 23.68282333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PANAGIA RODON TO AMA (pleasure) is stationary at 4 km off Piraeus."
  },
  {
   "id": "status-232047530",
   "type": "vessel_status",
   "mmsi": 232047530,
   "name": "VELA",
-  "lat": 37.93636,
-  "lon": 23.647823333333335,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.93632,
+  "lon": 23.647836666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "VELA (pleasure) is moored at Piraeus. Reported destination: PIRAEUS."
  },
  {
@@ -460,13 +420,33 @@
   "text": "ANURAG (pleasure) is stationary at 3 km off Piraeus. Reported destination: PIRAEUS."
  },
  {
+  "id": "status-256025000",
+  "type": "vessel_status",
+  "mmsi": 256025000,
+  "name": "LADY VERA",
+  "lat": 37.938515,
+  "lon": 23.66821666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "LADY VERA (pleasure) is moored at 3 km off Piraeus. Reported destination: ATHENS MARINA."
+ },
+ {
+  "id": "status-210551000",
+  "type": "vessel_status",
+  "mmsi": 210551000,
+  "name": "ALIA",
+  "lat": 37.94124,
+  "lon": 23.670513333333336,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ALIA (pleasure) is stationary at 3 km off Piraeus."
+ },
+ {
   "id": "status-249553000",
   "type": "vessel_status",
   "mmsi": 249553000,
   "name": "PALATIAL",
-  "lat": 37.96015333333333,
-  "lon": 23.574045,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.960148333333336,
+  "lon": 23.574065,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PALATIAL (pleasure) is stationary at Perama. Reported destination: ZEA."
  },
  {
@@ -484,9 +464,9 @@
   "type": "vessel_status",
   "mmsi": 249867000,
   "name": "BLADE6",
-  "lat": 37.94161833333333,
-  "lon": 23.66904333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.94161333333333,
+  "lon": 23.669056666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "BLADE6 (pleasure) is stationary at 3 km off Piraeus. Reported destination: ATHENS MARINA."
  },
  {
@@ -504,9 +484,9 @@
   "type": "vessel_status",
   "mmsi": 244814000,
   "name": "LADY DEE",
-  "lat": 37.92899,
-  "lon": 23.68310166666667,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.928983333333335,
+  "lon": 23.68311333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "LADY DEE (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS MARINA."
  },
  {
@@ -514,20 +494,50 @@
   "type": "vessel_status",
   "mmsi": 319837000,
   "name": "AMBROSIA",
-  "lat": 37.95987,
-  "lon": 23.576668333333334,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.959875000000004,
+  "lon": 23.576666666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "AMBROSIA (pleasure) is moored at 1 km off Perama. Reported destination: PERAMA."
+ },
+ {
+  "id": "status-636013899",
+  "type": "vessel_status",
+  "mmsi": 636013899,
+  "name": "BACCARA",
+  "lat": 37.93207333333333,
+  "lon": 23.684591666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "BACCARA (sailing) is stationary at 4 km off Piraeus."
  },
  {
   "id": "status-310863000",
   "type": "vessel_status",
   "mmsi": 310863000,
   "name": "AETOS",
-  "lat": 37.80475,
-  "lon": 23.774618333333333,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.80474666666667,
+  "lon": 23.774638333333332,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "AETOS (pleasure) is stationary at open water (37.805, 23.775). Reported destination: ANTIPAROS."
+ },
+ {
+  "id": "status-240314800",
+  "type": "vessel_status",
+  "mmsi": 240314800,
+  "name": "ARIS",
+  "lat": 37.932015,
+  "lon": 23.684725,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ARIS (pleasure) is stationary at 4 km off Piraeus."
+ },
+ {
+  "id": "status-237732700",
+  "type": "vessel_status",
+  "mmsi": 237732700,
+  "name": "IRENE'S",
+  "lat": 37.929991666666666,
+  "lon": 23.685143333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "IRENE'S (pleasure) is moored at 5 km off Piraeus. Reported destination: CYCLADES."
  },
  {
   "id": "status-240189900",
@@ -540,44 +550,54 @@
   "text": "ELVI (pleasure) is moored at 7 km off Piraeus. Reported destination: ALIMOS."
  },
  {
-  "id": "status-377427000",
+  "id": "status-241320000",
   "type": "vessel_status",
-  "mmsi": 377427000,
-  "name": "CHAKRA",
-  "lat": 37.95995333333334,
-  "lon": 23.573878333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "CHAKRA (pleasure) is moored at Perama. Reported destination: GRPER."
+  "mmsi": 241320000,
+  "name": "MARQUISE",
+  "lat": 37.96013000000001,
+  "lon": 23.573718333333332,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MARQUISE (passenger) is moored at Perama. Reported destination: GRPER."
  },
  {
   "id": "status-255912790",
   "type": "vessel_status",
   "mmsi": 255912790,
   "name": "BAGHEERA",
-  "lat": 37.93215166666666,
+  "lat": 37.932138333333334,
   "lon": 23.682595,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "BAGHEERA (pleasure) is stationary at 4 km off Piraeus."
  },
  {
-  "id": "status-261008031",
+  "id": "status-239982500",
   "type": "vessel_status",
-  "mmsi": 261008031,
-  "name": "AZURELLE",
-  "lat": 37.932766666666666,
-  "lon": 23.684743333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "AZURELLE (pleasure) is stationary at 4 km off Piraeus."
+  "mmsi": 239982500,
+  "name": "NOVA",
+  "lat": 37.931066666666666,
+  "lon": 23.648076666666668,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "NOVA (pleasure) is moored at Piraeus. Reported destination: ZEA."
+ },
+ {
+  "id": "status-631010093",
+  "type": "vessel_status",
+  "mmsi": 631010093,
+  "name": "ICE",
+  "lat": 37.95238833333334,
+  "lon": 23.55145333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ICE (pleasure) is moored at 2 km off Perama. Reported destination: GRPIR."
  },
  {
   "id": "status-240694500",
   "type": "vessel_status",
   "mmsi": 240694500,
   "name": "ALKYON V",
-  "lat": 37.983108333333334,
-  "lon": 23.418409999999998,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "ALKYON V (passenger) is stationary at open water (37.983, 23.418). Reported destination: FANEROMENH - MEGARA."
+  "lat": 37.983608333333336,
+  "lon": 23.417156666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ALKYON V (passenger) is underway at 2 knots near open water (37.984, 23.417), heading northwest. Reported destination: FANEROMENH - MEGARA."
  },
  {
   "id": "status-229197000",
@@ -588,16 +608,6 @@
   "lon": 23.773711666666667,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "POLYAIGOS (pleasure) is stationary at open water (37.803, 23.774). Reported destination: ASTIR."
- },
- {
-  "id": "status-240430500",
-  "type": "vessel_status",
-  "mmsi": 240430500,
-  "name": "OAK",
-  "lat": 37.938091666666665,
-  "lon": 23.668091666666665,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "OAK (pleasure) is stationary at 3 km off Piraeus. Reported destination: SEF."
  },
  {
   "id": "status-235100231",
@@ -614,10 +624,10 @@
   "type": "vessel_status",
   "mmsi": 241675000,
   "name": "KOHYLI",
-  "lat": 38.03333666666666,
-  "lon": 23.534364999999998,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "KOHYLI (tanker) is underway at 7 knots near Elefsina, heading north. Reported destination: PERIOCHI."
+  "lat": 38.037635,
+  "lon": 23.532656666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "KOHYLI (tanker) is moored at Elefsina. Reported destination: PERIOCHI."
  },
  {
   "id": "status-538071082",
@@ -628,16 +638,6 @@
   "lon": 23.576633333333334,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "MAGNA GRECIA (pleasure) is moored at 1 km off Perama. Reported destination: PERAMA."
- },
- {
-  "id": "status-241814000",
-  "type": "vessel_status",
-  "mmsi": 241814000,
-  "name": "BOJI",
-  "lat": 37.92883666666667,
-  "lon": 23.683713333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "BOJI (pleasure) is moored at 4 km off Piraeus. Reported destination: FLOISVOS MARINA."
  },
  {
   "id": "status-241917000",
@@ -674,9 +674,9 @@
   "type": "vessel_status",
   "mmsi": 256342000,
   "name": "M/Y LEDRA",
-  "lat": 37.93900166666666,
-  "lon": 23.668918333333334,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.93901,
+  "lon": 23.668906666666665,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "M/Y LEDRA (pleasure) is moored at 3 km off Piraeus. Reported destination: ATHENS MARINA."
  },
  {
@@ -694,9 +694,9 @@
   "type": "vessel_status",
   "mmsi": 240442200,
   "name": "ERA A",
-  "lat": 37.877595,
-  "lon": 23.72625833333333,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.877615,
+  "lon": 23.726235,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ERA A (pleasure) is stationary at open water (37.878, 23.726)."
  },
  {
@@ -704,9 +704,9 @@
   "type": "vessel_status",
   "mmsi": 240546900,
   "name": "ALFA",
-  "lat": 37.87515833333334,
-  "lon": 23.72778333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.875141666666664,
+  "lon": 23.727756666666668,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ALFA (pleasure) is stationary at open water (37.875, 23.728)."
  },
  {
@@ -714,9 +714,9 @@
   "type": "vessel_status",
   "mmsi": 319020000,
   "name": "LIGHTNING",
-  "lat": 37.933838333333334,
-  "lon": 23.681494999999998,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.93383666666667,
+  "lon": 23.681500000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "LIGHTNING (pleasure) is moored at 4 km off Piraeus. Reported destination: ATHENS."
  },
  {
@@ -728,6 +728,16 @@
   "lon": 23.725608333333334,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "KINTARO (pleasure) is moored at open water (37.878, 23.726). Reported destination: GYFADA."
+ },
+ {
+  "id": "status-253723000",
+  "type": "vessel_status",
+  "mmsi": 253723000,
+  "name": "RUTHIE",
+  "lat": 37.9377,
+  "lon": 23.686246666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "RUTHIE (sailing) is stationary at 4 km off Piraeus."
  },
  {
   "id": "status-215000153",
@@ -750,6 +760,16 @@
   "text": "SAGITTA (pleasure) is moored at 4 km off Piraeus."
  },
  {
+  "id": "status-248373000",
+  "type": "vessel_status",
+  "mmsi": 248373000,
+  "name": "AMAZING GRACE",
+  "lat": 37.93363333333333,
+  "lon": 23.679681666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AMAZING GRACE (pleasure) is stationary at 4 km off Piraeus."
+ },
+ {
   "id": "status-248112000",
   "type": "vessel_status",
   "mmsi": 248112000,
@@ -764,9 +784,9 @@
   "type": "vessel_status",
   "mmsi": 215285000,
   "name": "M/Y RARE FIND",
-  "lat": 37.930708333333335,
-  "lon": 23.683443333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.93072666666667,
+  "lon": 23.68344,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "M/Y RARE FIND (pleasure) is stationary at 4 km off Piraeus. Reported destination: FLOISVOS."
  },
  {
@@ -790,6 +810,16 @@
   "text": "JAAN is stationary at 3 km off Piraeus. Reported destination: ATHENS MARINA."
  },
  {
+  "id": "status-240591100",
+  "type": "vessel_status",
+  "mmsi": 240591100,
+  "name": "PAREAKI II",
+  "lat": 37.931111666666666,
+  "lon": 23.648761666666665,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PAREAKI II (pleasure) is moored at Piraeus. Reported destination: SIFNOS."
+ },
+ {
   "id": "status-241780000",
   "type": "vessel_status",
   "mmsi": 241780000,
@@ -804,10 +834,20 @@
   "type": "vessel_status",
   "mmsi": 319275200,
   "name": "SATEMI",
-  "lat": 37.93836666666667,
+  "lat": 37.938383333333334,
   "lon": 23.66825,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "SATEMI (pleasure) is moored at 3 km off Piraeus. Reported destination: ATHENS MARINE."
+ },
+ {
+  "id": "status-240679700",
+  "type": "vessel_status",
+  "mmsi": 240679700,
+  "name": "RIVIERA",
+  "lat": 37.91285666666667,
+  "lon": 23.702023333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "RIVIERA (sailing) is stationary at 7 km off Piraeus."
  },
  {
   "id": "status-248034000",
@@ -820,14 +860,34 @@
   "text": "GALA I (pleasure) is moored at Piraeus. Reported destination: ZEA."
  },
  {
-  "id": "status-518100927",
+  "id": "status-229931000",
   "type": "vessel_status",
-  "mmsi": 518100927,
-  "name": "PHOTON",
-  "lat": 37.93830333333334,
-  "lon": 23.66700666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "PHOTON (pleasure) is moored at 3 km off Piraeus. Reported destination: ATHENS SEF MARINA."
+  "mmsi": 229931000,
+  "name": "M/Y ADORA",
+  "lat": 37.93103333333333,
+  "lon": 23.680805000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "M/Y ADORA (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS."
+ },
+ {
+  "id": "status-240726100",
+  "type": "vessel_status",
+  "mmsi": 240726100,
+  "name": "MENANGIO X",
+  "lat": 37.96210333333333,
+  "lon": 23.570185,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MENANGIO X (passenger) is moored at Perama. Reported destination: --."
+ },
+ {
+  "id": "status-319238800",
+  "type": "vessel_status",
+  "mmsi": 319238800,
+  "name": "TOSUN",
+  "lat": 37.87791666666667,
+  "lon": 23.72585666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "TOSUN (pleasure) is moored at open water (37.878, 23.726). Reported destination: PUERTO BANUS MARBELL."
  },
  {
   "id": "status-240370900",
@@ -835,8 +895,8 @@
   "mmsi": 240370900,
   "name": "JUST MARIE II",
   "lat": 37.94208833333333,
-  "lon": 23.669255,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lon": 23.669203333333332,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "JUST MARIE II (pleasure) is moored at 3 km off Piraeus."
  },
  {
@@ -844,19 +904,39 @@
   "type": "vessel_status",
   "mmsi": 249573000,
   "name": "DAY OFF",
-  "lat": 37.928623333333334,
-  "lon": 23.68404333333333,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.92863,
+  "lon": 23.68403,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "DAY OFF (pleasure) is stationary at 4 km off Piraeus."
+ },
+ {
+  "id": "status-249091000",
+  "type": "vessel_status",
+  "mmsi": 249091000,
+  "name": "KOGO",
+  "lat": 37.959905000000006,
+  "lon": 23.57273,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "KOGO (pleasure) is moored at Perama. Reported destination: PERAMA."
+ },
+ {
+  "id": "status-241903000",
+  "type": "vessel_status",
+  "mmsi": 241903000,
+  "name": "DON'T WORRY",
+  "lat": 37.940913333333334,
+  "lon": 23.670391666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "DON'T WORRY (pleasure) was last heard near 3 km off Piraeus. Reported destination: PIRAEUS."
  },
  {
   "id": "status-256301000",
   "type": "vessel_status",
   "mmsi": 256301000,
   "name": "4LIFE",
-  "lat": 37.932685,
-  "lon": 23.684828333333332,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.932721666666666,
+  "lon": 23.684808333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "4LIFE (pleasure) is moored at 4 km off Piraeus."
  },
  {
@@ -874,9 +954,9 @@
   "type": "vessel_status",
   "mmsi": 240601800,
   "name": "SPRING",
-  "lat": 37.91354666666667,
-  "lon": 23.701235,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.91354333333334,
+  "lon": 23.701255,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "SPRING (sailing) is stationary at 7 km off Piraeus."
  },
  {
@@ -884,19 +964,29 @@
   "type": "vessel_status",
   "mmsi": 240680600,
   "name": "SWELL",
-  "lat": 37.91248333333333,
-  "lon": 23.70212666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.912465,
+  "lon": 23.702123333333336,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "SWELL (sailing) is stationary at 7 km off Piraeus."
+ },
+ {
+  "id": "status-518159228",
+  "type": "vessel_status",
+  "mmsi": 518159228,
+  "name": "NEBULA C",
+  "lat": 37.96088666666667,
+  "lon": 23.572205,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "NEBULA C (pleasure) is moored at Perama. Reported destination: PERAMA."
  },
  {
   "id": "status-239800500",
   "type": "vessel_status",
   "mmsi": 239800500,
   "name": "BUBBLY",
-  "lat": 37.93386666666667,
+  "lat": 37.93383333333334,
   "lon": 23.679761666666664,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "BUBBLY (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS."
  },
  {
@@ -904,9 +994,9 @@
   "type": "vessel_status",
   "mmsi": 311001240,
   "name": "MIZU",
-  "lat": 37.961531666666666,
-  "lon": 23.566793333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.961578333333335,
+  "lon": 23.566805,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "MIZU (pleasure) is stationary at Perama."
  },
  {
@@ -914,9 +1004,9 @@
   "type": "vessel_status",
   "mmsi": 241967000,
   "name": "LIBERDADE",
-  "lat": 37.96178999999999,
-  "lon": 23.572345,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.961845000000004,
+  "lon": 23.572361666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "LIBERDADE (pleasure) is stationary at Perama. Reported destination: SARONIK."
  },
  {
@@ -944,19 +1034,29 @@
   "type": "vessel_status",
   "mmsi": 241756000,
   "name": "KIMATA",
-  "lat": 37.937895000000005,
-  "lon": 23.6481,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.937905,
+  "lon": 23.648085,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "KIMATA (sailing) is moored at Piraeus."
+ },
+ {
+  "id": "status-240516400",
+  "type": "vessel_status",
+  "mmsi": 240516400,
+  "name": "VERINA STAR",
+  "lat": 37.91313666666667,
+  "lon": 23.70540833333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "VERINA STAR (pleasure) is stationary at 7 km off Piraeus."
  },
  {
   "id": "status-232055425",
   "type": "vessel_status",
   "mmsi": 232055425,
   "name": "AL AMANI",
-  "lat": 37.932289999999995,
-  "lon": 23.647106666666666,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.93222,
+  "lon": 23.647100000000002,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "AL AMANI is moored at Piraeus. Reported destination: POROS."
  },
  {
@@ -970,34 +1070,14 @@
   "text": "ASTARTE II (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS."
  },
  {
-  "id": "status-249844000",
-  "type": "vessel_status",
-  "mmsi": 249844000,
-  "name": "JAZ",
-  "lat": 37.93165333333333,
-  "lon": 23.65011666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "JAZ (pleasure) is moored at Piraeus. Reported destination: MARINA ZEAS."
- },
- {
   "id": "status-248704000",
   "type": "vessel_status",
   "mmsi": 248704000,
   "name": "OPTASIA",
   "lat": 37.93185666666667,
   "lon": 23.64716333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "OPTASIA (pleasure) is moored at Piraeus. Reported destination: M. ZEAS."
- },
- {
-  "id": "status-241506000",
-  "type": "vessel_status",
-  "mmsi": 241506000,
-  "name": "LYBOUSSAKIS LEON",
-  "lat": 37.95721666666667,
-  "lon": 23.611128333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "LYBOUSSAKIS LEON (special craft) is stationary at 3 km off Piraeus. Reported destination: PIRAEUS."
  },
  {
   "id": "status-240766800",
@@ -1040,6 +1120,16 @@
   "text": "ELEVEN I (pleasure) is stationary at 4 km off Piraeus."
  },
  {
+  "id": "status-240677300",
+  "type": "vessel_status",
+  "mmsi": 240677300,
+  "name": "AELIA",
+  "lat": 37.913151666666664,
+  "lon": 23.705835,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AELIA (pleasure) is stationary at 7 km off Piraeus."
+ },
+ {
   "id": "status-207836720",
   "type": "vessel_status",
   "mmsi": 207836720,
@@ -1050,23 +1140,23 @@
   "text": "ALTEYA (pleasure) is moored at 7 km off Piraeus. Reported destination: GR AIO."
  },
  {
-  "id": "status-240752500",
+  "id": "status-240653700",
   "type": "vessel_status",
-  "mmsi": 240752500,
-  "name": "CHRISTIANNA XV",
-  "lat": 37.91085833333333,
-  "lon": 23.706095,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "CHRISTIANNA XV (pleasure) is stationary at 7 km off Piraeus."
+  "mmsi": 240653700,
+  "name": "ALADDIN SANE",
+  "lat": 37.937255,
+  "lon": 23.64931,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ALADDIN SANE (pleasure) is moored at Piraeus."
  },
  {
   "id": "status-215314000",
   "type": "vessel_status",
   "mmsi": 215314000,
   "name": "VERTIGO",
-  "lat": 37.931493333333336,
-  "lon": 23.64979,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.931484999999995,
+  "lon": 23.649800000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "VERTIGO (pleasure) is moored at Piraeus. Reported destination: MARINA ZEA."
  },
  {
@@ -1078,6 +1168,16 @@
   "lon": 23.703723333333336,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "SLOW LIVE (sailing) is stationary at 7 km off Piraeus."
+ },
+ {
+  "id": "status-240580000",
+  "type": "vessel_status",
+  "mmsi": 240580000,
+  "name": "ARIADNE",
+  "lat": 38.02843333333333,
+  "lon": 23.496916666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ARIADNE (passenger) is stationary at Elefsis Bay anchorage. Reported destination: GREEU."
  },
  {
   "id": "status-240685000",
@@ -1154,9 +1254,9 @@
   "type": "vessel_status",
   "mmsi": 240657600,
   "name": "DREAM",
-  "lat": 37.91329666666666,
-  "lon": 23.70285833333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.91328333333333,
+  "lon": 23.70285,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "DREAM (sailing) is stationary at 7 km off Piraeus."
  },
  {
@@ -1180,6 +1280,16 @@
   "text": "CASERTA (pleasure) is moored at 4 km off Piraeus. Reported destination: FALIRO BAY."
  },
  {
+  "id": "status-538072772",
+  "type": "vessel_status",
+  "mmsi": 538072772,
+  "name": "SOLAS",
+  "lat": 37.913516666666666,
+  "lon": 23.702601666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SOLAS (pleasure) is stationary at 7 km off Piraeus."
+ },
+ {
   "id": "status-215995000",
   "type": "vessel_status",
   "mmsi": 215995000,
@@ -1194,10 +1304,10 @@
   "type": "vessel_status",
   "mmsi": 241583000,
   "name": "VERNICOS LIBERTY",
-  "lat": 37.96064166666667,
-  "lon": 23.556985,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "VERNICOS LIBERTY (special craft) is stationary at 1 km off Perama. Reported destination: PIRAEUS."
+  "lat": 37.95730666666667,
+  "lon": 23.559601666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "VERNICOS LIBERTY (special craft) is underway at 5 knots near 1 km off Perama, heading southeast. Reported destination: PIRAEUS."
  },
  {
   "id": "status-237296900",
@@ -1210,6 +1320,16 @@
   "text": "EVGENIA (cargo) is stationary at Spetses. Reported destination: SPETSES."
  },
  {
+  "id": "status-241811000",
+  "type": "vessel_status",
+  "mmsi": 241811000,
+  "name": "WHITE PEARL I",
+  "lat": 37.910995,
+  "lon": 23.70416833333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "WHITE PEARL I is at anchor at 7 km off Piraeus. Reported destination: ALIMOS."
+ },
+ {
   "id": "status-256003759",
   "type": "vessel_status",
   "mmsi": 256003759,
@@ -1218,36 +1338,6 @@
   "lon": 23.68345,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "CHRISMINE (pleasure) is stationary at 4 km off Piraeus."
- },
- {
-  "id": "status-240753300",
-  "type": "vessel_status",
-  "mmsi": 240753300,
-  "name": "AMAREA",
-  "lat": 37.91198166666666,
-  "lon": 23.701781666666665,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "AMAREA (pleasure) is stationary at 7 km off Piraeus."
- },
- {
-  "id": "status-248365000",
-  "type": "vessel_status",
-  "mmsi": 248365000,
-  "name": "OPTION B",
-  "lat": 37.93004,
-  "lon": 23.684976666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "OPTION B (pleasure) is moored at 4 km off Piraeus. Reported destination: MARINA FLISVOS."
- },
- {
-  "id": "status-240182500",
-  "type": "vessel_status",
-  "mmsi": 240182500,
-  "name": "AQUAHOLIC",
-  "lat": 37.91370333333334,
-  "lon": 23.70229833333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "AQUAHOLIC (sailing) is stationary at 7 km off Piraeus."
  },
  {
   "id": "status-239735200",
@@ -1264,9 +1354,9 @@
   "type": "vessel_status",
   "mmsi": 240573400,
   "name": "LEWIS",
-  "lat": 37.91242166666667,
-  "lon": 23.704951666666666,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.912405,
+  "lon": 23.704921666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "LEWIS (sailing) is stationary at 7 km off Piraeus."
  },
  {
@@ -1290,6 +1380,16 @@
   "text": "DIAMONDSEAS (sailing) is stationary at 7 km off Piraeus."
  },
  {
+  "id": "status-240483400",
+  "type": "vessel_status",
+  "mmsi": 240483400,
+  "name": "TIGRA",
+  "lat": 37.93208166666667,
+  "lon": 23.682736666666663,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "TIGRA (pleasure) is stationary at 4 km off Piraeus."
+ },
+ {
   "id": "status-240531100",
   "type": "vessel_status",
   "mmsi": 240531100,
@@ -1300,23 +1400,13 @@
   "text": "ELLY (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS."
  },
  {
-  "id": "status-240138600",
-  "type": "vessel_status",
-  "mmsi": 240138600,
-  "name": "ALCYONE",
-  "lat": 38.03875333333334,
-  "lon": 23.555295,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ALCYONE (cargo) is moored at Elefsina. Reported destination: GRELEFSIS."
- },
- {
   "id": "status-239780000",
   "type": "vessel_status",
   "mmsi": 239780000,
   "name": "HARMONY G",
-  "lat": 37.93316166666667,
-  "lon": 23.650318333333335,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.93317666666667,
+  "lon": 23.650346666666668,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "HARMONY G (passenger) is moored at Piraeus. Reported destination: MARINA ZEAS."
  },
  {
@@ -1344,10 +1434,20 @@
   "type": "vessel_status",
   "mmsi": 240482800,
   "name": "PASTEL",
-  "lat": 37.912929999999996,
-  "lon": 23.701990000000002,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.912925,
+  "lon": 23.701968333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PASTEL (sailing) is stationary at 7 km off Piraeus."
+ },
+ {
+  "id": "status-240576700",
+  "type": "vessel_status",
+  "mmsi": 240576700,
+  "name": "AMARYLLIS",
+  "lat": 37.913673333333335,
+  "lon": 23.700758333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AMARYLLIS (sailing) is stationary at 6 km off Piraeus."
  },
  {
   "id": "status-538072087",
@@ -1390,6 +1490,16 @@
   "text": "ARTISAN (pleasure) is moored at Piraeus. Reported destination: ZEA."
  },
  {
+  "id": "status-240308500",
+  "type": "vessel_status",
+  "mmsi": 240308500,
+  "name": "VENUS",
+  "lat": 37.91464,
+  "lon": 23.702555,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "VENUS (sailing) is stationary at 7 km off Piraeus."
+ },
+ {
   "id": "status-241443000",
   "type": "vessel_status",
   "mmsi": 241443000,
@@ -1414,10 +1524,20 @@
   "type": "vessel_status",
   "mmsi": 239951600,
   "name": "HYDRA VIII",
-  "lat": 37.914226666666664,
-  "lon": 23.699943333333334,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.91363833333333,
+  "lon": 23.699575,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "HYDRA VIII (pleasure) is stationary at 6 km off Piraeus."
+ },
+ {
+  "id": "status-247037480",
+  "type": "vessel_status",
+  "mmsi": 247037480,
+  "name": "SIGNORA M",
+  "lat": 37.93686,
+  "lon": 23.646400000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SIGNORA M (pleasure) is stationary at Piraeus."
  },
  {
   "id": "status-239392400",
@@ -1430,23 +1550,13 @@
   "text": "SHOOTING STAR (sailing) is moored at 7 km off Piraeus. Reported destination: AGIOS KOSMAS."
  },
  {
-  "id": "status-239076600",
-  "type": "vessel_status",
-  "mmsi": 239076600,
-  "name": "ANNA II",
-  "lat": 37.91370166666666,
-  "lon": 23.70602166666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ANNA II (sailing) is stationary at 7 km off Piraeus."
- },
- {
   "id": "status-230052180",
   "type": "vessel_status",
   "mmsi": 230052180,
   "name": "INSPIRATION",
-  "lat": 37.928916666666666,
+  "lat": 37.92893333333333,
   "lon": 23.683249999999997,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "INSPIRATION (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS."
  },
  {
@@ -1478,6 +1588,16 @@
   "lon": 23.685461666666665,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "GIORGIO (sailing) is stationary at 4 km off Piraeus."
+ },
+ {
+  "id": "status-319012900",
+  "type": "vessel_status",
+  "mmsi": 319012900,
+  "name": "RADIANT",
+  "lat": 37.93476833333333,
+  "lon": 23.681708333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "RADIANT (pleasure) is moored at 4 km off Piraeus. Reported destination: FLISVOS ATHENS GR."
  },
  {
   "id": "status-319110100",
@@ -1554,9 +1674,9 @@
   "type": "vessel_status",
   "mmsi": 237002600,
   "name": "APOLLON HELLAS",
-  "lat": 37.949713333333335,
-  "lon": 23.601865,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.94968333333334,
+  "lon": 23.60186,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "APOLLON HELLAS (passenger) is stationary at 3 km off Piraeus. Reported destination: ARGOSARONIKOS."
  },
  {
@@ -1564,19 +1684,29 @@
   "type": "vessel_status",
   "mmsi": 239878700,
   "name": "PROMISE",
-  "lat": 37.91177666666667,
-  "lon": 23.705931666666668,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.91182166666667,
+  "lon": 23.705904999999998,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PROMISE (sailing) is stationary at 7 km off Piraeus. Reported destination: ERMIONE."
+ },
+ {
+  "id": "status-249574000",
+  "type": "vessel_status",
+  "mmsi": 249574000,
+  "name": "R JUNIORS",
+  "lat": 37.960431666666665,
+  "lon": 23.570078333333335,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "R JUNIORS (pleasure) is moored at Perama. Reported destination: GRPIR."
  },
  {
   "id": "status-375117000",
   "type": "vessel_status",
   "mmsi": 375117000,
   "name": "HAPPY DOLPHIN II",
-  "lat": 37.93799833333333,
-  "lon": 23.667973333333336,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.938005,
+  "lon": 23.667971666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "HAPPY DOLPHIN II (pleasure) is stationary at 3 km off Piraeus."
  },
  {
@@ -1600,6 +1730,16 @@
   "text": "CHRISTOS XLV (special craft) is stationary at 6 km off Perama. Reported destination: PERAMA."
  },
  {
+  "id": "status-241088000",
+  "type": "vessel_status",
+  "mmsi": 241088000,
+  "name": "DADDYS TOY",
+  "lat": 37.91200833333333,
+  "lon": 23.705625,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "DADDYS TOY (sailing) is moored at 7 km off Piraeus. Reported destination: EGINA."
+ },
+ {
   "id": "status-240748700",
   "type": "vessel_status",
   "mmsi": 240748700,
@@ -1614,9 +1754,9 @@
   "type": "vessel_status",
   "mmsi": 240922000,
   "name": "PROTUG 17",
-  "lat": 37.93469833333334,
-  "lon": 23.622653333333336,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 37.934729999999995,
+  "lon": 23.622656666666668,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PROTUG 17 (special craft) is stationary at Piraeus. Reported destination: DRAPETSONA-PIRAEUS."
  },
  {
@@ -1640,14 +1780,14 @@
   "text": "AERO 5 HIGHSPEED (high-speed craft) is moored at Piraeus. Reported destination: ARGOSARONIKOS."
  },
  {
-  "id": "status-240176300",
+  "id": "status-256531000",
   "type": "vessel_status",
-  "mmsi": 240176300,
-  "name": "SUMMER FUN",
-  "lat": 37.877539999999996,
-  "lon": 23.726025,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "SUMMER FUN (pleasure) is moored at open water (37.878, 23.726). Reported destination: ATHENS AKS."
+  "mmsi": 256531000,
+  "name": "SAMARA",
+  "lat": 37.937165,
+  "lon": 23.64995,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SAMARA (passenger) is stationary at Piraeus."
  },
  {
   "id": "status-241928000",
@@ -1674,10 +1814,10 @@
   "type": "vessel_status",
   "mmsi": 352978270,
   "name": "SEA URCHIN",
-  "lat": 37.949243333333335,
-  "lon": 23.586088333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "SEA URCHIN (cargo) is underway at 6 knots near 2 km off Perama, heading east. Reported destination: TRIST."
+  "lat": 37.917451666666665,
+  "lon": 23.60249,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SEA URCHIN (cargo) is underway at 7 knots near Piraeus anchorage, heading southwest. Reported destination: TRIST."
  },
  {
   "id": "status-210405000",
@@ -1694,10 +1834,10 @@
   "type": "vessel_status",
   "mmsi": 237070600,
   "name": "IFESTOS 2",
-  "lat": 37.95784166666667,
-  "lon": 23.60981,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "IFESTOS 2 (special craft) is stationary at 3 km off Piraeus. Reported destination: PIRAEUS."
+  "lat": 37.95370333333334,
+  "lon": 23.588261666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "IFESTOS 2 (special craft) is underway at 1 knots near 2 km off Perama, heading northwest. Reported destination: PIRAEUS."
  },
  {
   "id": "status-209395000",
@@ -1730,16 +1870,6 @@
   "text": "AIGAION PELAGOS (special craft) is stationary at Piraeus. Reported destination: PIRAEUS."
  },
  {
-  "id": "status-240323500",
-  "type": "vessel_status",
-  "mmsi": 240323500,
-  "name": "CONDOR A",
-  "lat": 37.933033333333334,
-  "lon": 23.64818166666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "CONDOR A (pleasure) is moored at Piraeus. Reported destination: AGIOS KOSMAS."
- },
- {
   "id": "status-248083000",
   "type": "vessel_status",
   "mmsi": 248083000,
@@ -1770,44 +1900,34 @@
   "text": "CHRISTOS XIII (special craft) is underway at 4 knots near 2 km off Perama, heading west. Reported destination: PIRAEUS."
  },
  {
-  "id": "status-232068648",
+  "id": "status-237932700",
   "type": "vessel_status",
-  "mmsi": 232068648,
-  "name": "PACIFIC",
-  "lat": 37.91622666666667,
-  "lon": 23.097665,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "PACIFIC (sailing) is stationary at open water (37.916, 23.098)."
+  "mmsi": 237932700,
+  "name": "ATHINA P",
+  "lat": 37.965720000000005,
+  "lon": 23.530421666666665,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ATHINA P (passenger) is stationary at Salamina (Paloukia). Reported destination: PALOUKIA-PERAMA."
  },
  {
-  "id": "status-240721400",
+  "id": "status-232056562",
   "type": "vessel_status",
-  "mmsi": 240721400,
-  "name": "TRITONE",
-  "lat": 37.91173166666667,
-  "lon": 23.706236666666666,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "TRITONE (pleasure) is moored at 7 km off Piraeus."
+  "mmsi": 232056562,
+  "name": "MARQUISA",
+  "lat": 37.877696666666665,
+  "lon": 23.725403333333336,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MARQUISA (pleasure) is stationary at open water (37.878, 23.725)."
  },
  {
-  "id": "status-352004082",
+  "id": "status-310065000",
   "type": "vessel_status",
-  "mmsi": 352004082,
-  "name": "GAS HELENA",
-  "lat": 37.91475833333333,
-  "lon": 23.550051666666665,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "GAS HELENA is at anchor at Piraeus anchorage. Reported destination: GR PIR."
- },
- {
-  "id": "status-256100000",
-  "type": "vessel_status",
-  "mmsi": 256100000,
-  "name": "ZALIV III",
-  "lat": 37.91100333333333,
-  "lon": 23.70333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ZALIV III (pleasure) is moored at 7 km off Piraeus. Reported destination: ALIMOS."
+  "mmsi": 310065000,
+  "name": "GRAND OCEAN",
+  "lat": 37.96067666666667,
+  "lon": 23.564226666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "GRAND OCEAN (pleasure) is moored at Perama. Reported destination: N/A."
  },
  {
   "id": "status-237009900",
@@ -1824,9 +1944,9 @@
   "type": "vessel_status",
   "mmsi": 237529000,
   "name": "AEGAEO",
-  "lat": 37.940241666666665,
-  "lon": 23.62257333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.94024833333334,
+  "lon": 23.622576666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "AEGAEO is moored at Piraeus. Reported destination: PIRAEUS."
  },
  {
@@ -1834,9 +1954,9 @@
   "type": "vessel_status",
   "mmsi": 210658000,
   "name": "MAGIC 5",
-  "lat": 37.94355666666667,
-  "lon": 23.64313333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.943525,
+  "lon": 23.64315333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "MAGIC 5 (high-speed craft) is stationary at Piraeus. Reported destination: GRPIR."
  },
  {
@@ -1844,9 +1964,9 @@
   "type": "vessel_status",
   "mmsi": 237023600,
   "name": "FLYING DOLPHIN XVII",
-  "lat": 37.96067666666667,
+  "lat": 37.96070666666667,
   "lon": 23.56318,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "FLYING DOLPHIN XVII (high-speed craft) is stationary at Perama. Reported destination: ARGOSARONIKOS."
  },
  {
@@ -1858,6 +1978,26 @@
   "lon": 23.648941666666666,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "SENTINEL (sailing) is moored at Piraeus."
+ },
+ {
+  "id": "status-237818200",
+  "type": "vessel_status",
+  "mmsi": 237818200,
+  "name": "FANEROMENI",
+  "lat": 37.984143333333336,
+  "lon": 23.41875333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "FANEROMENI (passenger) is stationary at open water (37.984, 23.419). Reported destination: PALOUKIA PERAMA."
+ },
+ {
+  "id": "status-240605500",
+  "type": "vessel_status",
+  "mmsi": 240605500,
+  "name": "AD ASTRA",
+  "lat": 37.9321,
+  "lon": 23.651023333333335,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AD ASTRA (pleasure) is moored at Piraeus."
  },
  {
   "id": "status-248542000",
@@ -1930,6 +2070,16 @@
   "text": "IONIS (passenger) is stationary at 3 km off Piraeus. Reported destination: LAVRIO."
  },
  {
+  "id": "status-538013148",
+  "type": "vessel_status",
+  "mmsi": 538013148,
+  "name": "SENIORITY",
+  "lat": 37.91923166666666,
+  "lon": 23.556736666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SENIORITY (tanker) is at anchor at Piraeus anchorage. Reported destination: GRPIR."
+ },
+ {
   "id": "status-237572800",
   "type": "vessel_status",
   "mmsi": 237572800,
@@ -1944,9 +2094,9 @@
   "type": "vessel_status",
   "mmsi": 248389000,
   "name": "ECOGENIUS",
-  "lat": 37.91672666666667,
-  "lon": 23.543296666666667,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.91697,
+  "lon": 23.544,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ECOGENIUS (tanker) is at anchor at Piraeus anchorage. Reported destination: GR PIR."
  },
  {
@@ -1954,10 +2104,10 @@
   "type": "vessel_status",
   "mmsi": 237353500,
   "name": "PSYTTALIA II",
-  "lat": 37.94286833333333,
-  "lon": 23.588731666666668,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "PSYTTALIA II (passenger) is stationary at 3 km off Perama. Reported destination: PSYTTALIA."
+  "lat": 37.957229999999996,
+  "lon": 23.60920666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PSYTTALIA II (passenger) is stationary at 3 km off Piraeus. Reported destination: PSYTTALIA."
  },
  {
   "id": "status-241728000",
@@ -1974,9 +2124,9 @@
   "type": "vessel_status",
   "mmsi": 240695200,
   "name": "CARINO",
-  "lat": 37.86268166666667,
-  "lon": 23.742778333333334,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.86267833333333,
+  "lon": 23.742771666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "CARINO (pleasure) is stationary at open water (37.863, 23.743). Reported destination: ELEYSINA."
  },
  {
@@ -1990,36 +2140,6 @@
   "text": "CECILIE F (cargo) is moored at Elefsina. Reported destination: GR ELE."
  },
  {
-  "id": "status-232050370",
-  "type": "vessel_status",
-  "mmsi": 232050370,
-  "name": "MARGARITA",
-  "lat": 37.961475,
-  "lon": 23.572325,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "MARGARITA (pleasure) is stationary at Perama."
- },
- {
-  "id": "status-240801400",
-  "type": "vessel_status",
-  "mmsi": 240801400,
-  "name": "PROTOPOROS XX",
-  "lat": 37.95885166666667,
-  "lon": 23.540213333333334,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "PROTOPOROS XX (passenger) is underway at 7 knots near 1 km off Salamina (Paloukia), heading east."
- },
- {
-  "id": "status-319122100",
-  "type": "vessel_status",
-  "mmsi": 319122100,
-  "name": "ALMAHA",
-  "lat": 37.931643333333334,
-  "lon": 23.680135,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ALMAHA (pleasure) is moored at 4 km off Piraeus. Reported destination: MARINA FLOISVOS."
- },
- {
   "id": "status-374757000",
   "type": "vessel_status",
   "mmsi": 374757000,
@@ -2028,16 +2148,6 @@
   "lon": 23.56012666666667,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "AEGEAN ODYSSEY (passenger) is moored at Perama. Reported destination: GRPER."
- },
- {
-  "id": "status-240602100",
-  "type": "vessel_status",
-  "mmsi": 240602100,
-  "name": "PITA",
-  "lat": 37.74478,
-  "lon": 23.42867,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "PITA (sailing) is stationary at Aegina."
  },
  {
   "id": "status-256002037",
@@ -2050,23 +2160,13 @@
   "text": "AMALI (pleasure) is stationary at 7 km off Piraeus."
  },
  {
-  "id": "status-232037006",
-  "type": "vessel_status",
-  "mmsi": 232037006,
-  "name": "INFINITY II",
-  "lat": 37.93733333333333,
-  "lon": 23.649408333333334,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "INFINITY II is stationary at Piraeus."
- },
- {
   "id": "status-248989000",
   "type": "vessel_status",
   "mmsi": 248989000,
   "name": "LADY G II",
-  "lat": 37.93284666666667,
-  "lon": 23.647708333333334,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.93278166666666,
+  "lon": 23.647695,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "LADY G II (pleasure) is moored at Piraeus. Reported destination: MARINA ZEA."
  },
  {
@@ -2084,29 +2184,49 @@
   "type": "vessel_status",
   "mmsi": 241904000,
   "name": "DIAS",
-  "lat": 37.962893333333334,
-  "lon": 23.54673,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "DIAS (special craft) is underway at 6 knots near 1 km off Salamina (Paloukia), heading south. Reported destination: GR PIR."
+  "lat": 37.938918333333326,
+  "lon": 23.63398,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "DIAS (special craft) is stationary at Piraeus. Reported destination: GR PIR."
+ },
+ {
+  "id": "status-241798000",
+  "type": "vessel_status",
+  "mmsi": 241798000,
+  "name": "ARGO",
+  "lat": 38.034528333333334,
+  "lon": 23.499665,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ARGO (cargo) is moored at Elefsis Bay anchorage. Reported destination: GREEU."
+ },
+ {
+  "id": "status-241844000",
+  "type": "vessel_status",
+  "mmsi": 241844000,
+  "name": "SEA WOLF",
+  "lat": 37.99821,
+  "lon": 23.420438333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SEA WOLF is moored at open water (37.998, 23.420)."
  },
  {
   "id": "status-237955000",
   "type": "vessel_status",
   "mmsi": 237955000,
   "name": "FAST FERRIES ANDROS",
-  "lat": 38.02436333333333,
-  "lon": 24.012165,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "FAST FERRIES ANDROS (passenger) is stationary at Rafina. Reported destination: R A T M."
+  "lat": 38.024413333333335,
+  "lon": 24.012108333333334,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "FAST FERRIES ANDROS (passenger) is moored at Rafina. Reported destination: R A T M."
  },
  {
   "id": "status-239564400",
   "type": "vessel_status",
   "mmsi": 239564400,
   "name": "ANNA-MARIA",
-  "lat": 37.950849999999996,
-  "lon": 23.543728333333334,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.95083833333333,
+  "lon": 23.543733333333332,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ANNA-MARIA (passenger) is stationary at 2 km off Salamina (Paloukia). Reported destination: GRSAL."
  },
  {
@@ -2114,10 +2234,10 @@
   "type": "vessel_status",
   "mmsi": 241925000,
   "name": "CHRISTOS 73",
-  "lat": 38.012148333333336,
-  "lon": 23.59007666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "CHRISTOS 73 (special craft) is underway at 2 knots near 5 km off Elefsina, heading east. Reported destination: SALAMIS."
+  "lat": 38.00192166666667,
+  "lon": 23.550785,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "CHRISTOS 73 (special craft) is underway at 7 knots near 4 km off Elefsina, heading southwest. Reported destination: SALAMIS."
  },
  {
   "id": "status-241872000",
@@ -2130,43 +2250,33 @@
   "text": "VERNICOS SCAFI III (special craft) is stationary at Elefsis Bay anchorage. Reported destination: PIRAEUS."
  },
  {
-  "id": "status-538011838",
-  "type": "vessel_status",
-  "mmsi": 538011838,
-  "name": "IRIS I",
-  "lat": 37.959795,
-  "lon": 23.562043333333335,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "IRIS I (cargo) is moored at Perama. Reported destination: GR PIR."
- },
- {
   "id": "status-241395000",
   "type": "vessel_status",
   "mmsi": 241395000,
   "name": "CHRISTOS XXXIII",
-  "lat": 38.009015,
-  "lon": 23.593278333333334,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "CHRISTOS XXXIII (special craft) is underway at 1 knots near 6 km off Perama, heading south. Reported destination: GRKTS."
+  "lat": 38.009045,
+  "lon": 23.593315,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "CHRISTOS XXXIII (special craft) is stationary at 6 km off Perama. Reported destination: GRKTS."
  },
  {
   "id": "status-240819200",
   "type": "vessel_status",
   "mmsi": 240819200,
   "name": "THEOLOGOS V. III",
-  "lat": 37.98123833333333,
-  "lon": 23.413,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "THEOLOGOS V. III (passenger) is underway at 11 knots near open water (37.981, 23.413), heading north. Reported destination: SALAMINA."
+  "lat": 37.967999999999996,
+  "lon": 23.40118,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "THEOLOGOS V. III (passenger) is stationary at open water (37.968, 23.401). Reported destination: SALAMINA."
  },
  {
   "id": "status-240406500",
   "type": "vessel_status",
   "mmsi": 240406500,
   "name": "CAPTAIN MICHALIS X",
-  "lat": 37.956603333333334,
-  "lon": 23.605346666666666,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.95666000000001,
+  "lon": 23.60533333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "CAPTAIN MICHALIS X is stationary at 3 km off Piraeus. Reported destination: PIRAEUS."
  },
  {
@@ -2184,9 +2294,9 @@
   "type": "vessel_status",
   "mmsi": 241469000,
   "name": "CHRISTOS XXX",
-  "lat": 38.02446666666666,
-  "lon": 23.5915,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 38.027566666666665,
+  "lon": 23.59555,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "CHRISTOS XXX (special craft) is stationary at 5 km off Elefsina."
  },
  {
@@ -2204,19 +2314,29 @@
   "type": "vessel_status",
   "mmsi": 241639000,
   "name": "SIRIOS CEMENT VI",
-  "lat": 37.82707666666667,
-  "lon": 23.613408333333332,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "SIRIOS CEMENT VI (cargo) is underway at 9 knots near open water (37.827, 23.613), heading south. Reported destination: GRVTH."
+  "lat": 37.776381666666666,
+  "lon": 23.640120000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SIRIOS CEMENT VI (cargo) is underway at 10 knots near open water (37.776, 23.640), heading southeast. Reported destination: GRVTH."
+ },
+ {
+  "id": "status-232067114",
+  "type": "vessel_status",
+  "mmsi": 232067114,
+  "name": "KOKO IV",
+  "lat": 37.937601666666666,
+  "lon": 23.650141666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "KOKO IV (pleasure) is stationary at Piraeus."
  },
  {
   "id": "status-636016470",
   "type": "vessel_status",
   "mmsi": 636016470,
   "name": "GAS MADRID",
-  "lat": 38.01374666666666,
-  "lon": 23.524001666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
+  "lat": 38.01467,
+  "lon": 23.523476666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "GAS MADRID (tanker) is at anchor at 3 km off Elefsina. Reported destination: GR ASS."
  },
  {
@@ -2228,6 +2348,16 @@
   "lon": 23.55282,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "AG KIRIAKI (tanker) is moored at 2 km off Perama. Reported destination: GRPIR."
+ },
+ {
+  "id": "status-240483600",
+  "type": "vessel_status",
+  "mmsi": 240483600,
+  "name": "ANEMOS",
+  "lat": 37.95,
+  "lon": 23.600666666666665,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ANEMOS (passenger) is moored at 3 km off Piraeus. Reported destination: SARONIKOS GULF."
  },
  {
   "id": "status-240531700",
@@ -2244,9 +2374,9 @@
   "type": "vessel_status",
   "mmsi": 229785000,
   "name": "OCEAN PARADISE",
-  "lat": 37.92933,
-  "lon": 23.682348333333334,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.92932333333333,
+  "lon": 23.682354999999998,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "OCEAN PARADISE (pleasure) is stationary at 4 km off Piraeus. Reported destination: FLISVOS."
  },
  {
@@ -2255,8 +2385,8 @@
   "mmsi": 240202700,
   "name": "ALMA",
   "lat": 37.87830333333333,
-  "lon": 23.724474999999998,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lon": 23.724483333333335,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "ALMA is stationary at open water (37.878, 23.724)."
  },
  {
@@ -2280,14 +2410,34 @@
   "text": "MYKONOS III (cargo) is at anchor at Elefsina. Reported destination: GR EEU."
  },
  {
+  "id": "status-240560000",
+  "type": "vessel_status",
+  "mmsi": 240560000,
+  "name": "ARCADIA",
+  "lat": 37.71846666666667,
+  "lon": 23.330766666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ARCADIA is at anchor at 3 km off Agistri (Skala)."
+ },
+ {
   "id": "status-538009972",
   "type": "vessel_status",
   "mmsi": 538009972,
   "name": "FONTANA",
-  "lat": 37.39767333333334,
-  "lon": 24.055888333333332,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "FONTANA (tanker) is underway at 1 knots near open water (37.398, 24.056), heading north. Reported destination: LY MHR."
+  "lat": 37.419999999999995,
+  "lon": 24.057655,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "FONTANA (tanker) is underway at 2 knots near open water (37.420, 24.058), heading north. Reported destination: LY MHR."
+ },
+ {
+  "id": "status-351707000",
+  "type": "vessel_status",
+  "mmsi": 351707000,
+  "name": "UNZILE ANA",
+  "lat": 38.035223333333334,
+  "lon": 23.539115,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "UNZILE ANA (cargo) is moored at Elefsina. Reported destination: GRELE."
  },
  {
   "id": "status-237008100",
@@ -2304,10 +2454,10 @@
   "type": "vessel_status",
   "mmsi": 237006500,
   "name": "DIMITRIOS",
-  "lat": 38.031795,
-  "lon": 23.588379999999997,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "DIMITRIOS (cargo) is underway at 2 knots near 4 km off Elefsina, heading west. Reported destination: GRASS."
+  "lat": 37.957676666666664,
+  "lon": 23.550846666666665,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "DIMITRIOS (cargo) is underway at 6 knots near 2 km off Perama, heading southeast. Reported destination: GRASS."
  },
  {
   "id": "status-240136100",
@@ -2324,10 +2474,10 @@
   "type": "vessel_status",
   "mmsi": 308688000,
   "name": "EMERALD LEADER",
-  "lat": 37.15761666666666,
-  "lon": 24.03564,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "EMERALD LEADER is underway at 1 knots near open water (37.158, 24.036), heading northeast. Reported destination: GRPIR."
+  "lat": 37.16003333333333,
+  "lon": 24.04141,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "EMERALD LEADER is underway at 1 knots near open water (37.160, 24.041), heading northeast. Reported destination: GRPIR."
  },
  {
   "id": "status-636026490",
@@ -2360,6 +2510,16 @@
   "text": "FALCON UA (cargo) is at anchor at Piraeus anchorage. Reported destination: PIRAEUS."
  },
  {
+  "id": "status-255804760",
+  "type": "vessel_status",
+  "mmsi": 255804760,
+  "name": "BG BLUE",
+  "lat": 37.872499999999995,
+  "lon": 23.54877,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "BG BLUE (cargo) is at anchor at Piraeus anchorage. Reported destination: GR PIR."
+ },
+ {
   "id": "status-228505700",
   "type": "vessel_status",
   "mmsi": 228505700,
@@ -2384,20 +2544,10 @@
   "type": "vessel_status",
   "mmsi": 432734000,
   "name": "PLEIADES LEADER",
-  "lat": 37.81254333333333,
-  "lon": 23.547778333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "PLEIADES LEADER (cargo) is underway at 1 knots near open water (37.813, 23.548), heading northeast. Reported destination: GR PIR."
- },
- {
-  "id": "status-240803100",
-  "type": "vessel_status",
-  "mmsi": 240803100,
-  "name": "ARTEMIS",
-  "lat": 37.99921,
-  "lon": 23.420875000000002,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "ARTEMIS is stationary at open water (37.999, 23.421)."
+  "lat": 37.81504333333333,
+  "lon": 23.552018333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PLEIADES LEADER (cargo) is underway at 1 knots near open water (37.815, 23.552), heading northeast. Reported destination: GR PIR."
  },
  {
   "id": "status-240417300",
@@ -2418,16 +2568,6 @@
   "lon": 23.087816666666665,
   "time_utc": "2026-12-22T10:26:32+00:00",
   "text": "SKALOTI (tanker) is moored at 7 km off Corinth Canal (Isthmia). Reported destination: GRAGT."
- },
- {
-  "id": "status-312197000",
-  "type": "vessel_status",
-  "mmsi": 312197000,
-  "name": "DEEB BREEZE",
-  "lat": 37.672875,
-  "lon": 23.69404666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "DEEB BREEZE (cargo) is underway at 9 knots near open water (37.673, 23.694), heading south. Reported destination: GR PIR."
  },
  {
   "id": "status-636025274",
@@ -2464,20 +2604,40 @@
   "type": "vessel_status",
   "mmsi": 636016204,
   "name": "MSC PRATITI",
-  "lat": 37.61121166666667,
-  "lon": 23.718041666666668,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "MSC PRATITI (cargo) is underway at 11 knots near open water (37.611, 23.718), heading northeast. Reported destination: GRPIR."
+  "lat": 37.67756833333333,
+  "lon": 23.74981,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MSC PRATITI (cargo) is underway at 13 knots near open water (37.678, 23.750), heading north. Reported destination: GRPIR."
+ },
+ {
+  "id": "status-240341200",
+  "type": "vessel_status",
+  "mmsi": 240341200,
+  "name": "ALLY",
+  "lat": 37.91274166666667,
+  "lon": 23.700775,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ALLY (pleasure) is stationary at 7 km off Piraeus. Reported destination: PORTOCHELI."
+ },
+ {
+  "id": "status-240657100",
+  "type": "vessel_status",
+  "mmsi": 240657100,
+  "name": "BELLATRIX",
+  "lat": 37.91417166666667,
+  "lon": 23.699931666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "BELLATRIX is stationary at 6 km off Piraeus."
  },
  {
   "id": "status-241442000",
   "type": "vessel_status",
   "mmsi": 241442000,
   "name": "PANTANASSA",
-  "lat": 38.00212,
-  "lon": 23.549603333333334,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "PANTANASSA is underway at 6 knots near 4 km off Elefsina, heading south."
+  "lat": 37.96931,
+  "lon": 23.54496,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PANTANASSA is underway at 6 knots near 1 km off Salamina (Paloukia), heading south."
  },
  {
   "id": "status-255802280",
@@ -2504,9 +2664,9 @@
   "type": "vessel_status",
   "mmsi": 311001768,
   "name": "CMA CGM WEST",
-  "lat": 37.88863333333334,
-  "lon": 23.560151666666666,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.88861833333333,
+  "lon": 23.560095,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "CMA CGM WEST (cargo) is at anchor at Piraeus anchorage. Reported destination: GRPIR."
  },
  {
@@ -2534,9 +2694,9 @@
   "type": "vessel_status",
   "mmsi": 240727400,
   "name": "COOL",
-  "lat": 37.932185,
-  "lon": 23.647053333333336,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.93219666666666,
+  "lon": 23.64704833333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "COOL is stationary at Piraeus."
  },
  {
@@ -2544,10 +2704,10 @@
   "type": "vessel_status",
   "mmsi": 249530000,
   "name": "TIARA",
-  "lat": 37.78733,
-  "lon": 23.524591666666666,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "TIARA (cargo) is at anchor at 6 km off Souvala. Reported destination: ELEUSIS."
+  "lat": 37.806615,
+  "lon": 23.55503333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "TIARA (cargo) is underway at 8 knots near open water (37.807, 23.555), heading northeast. Reported destination: ELEUSIS."
  },
  {
   "id": "status-240246000",
@@ -2560,53 +2720,43 @@
   "text": "ZOE (cargo) is underway at 8 knots near open water (37.784, 23.641), heading southeast. Reported destination: GRASS."
  },
  {
-  "id": "status-257903000",
-  "type": "vessel_status",
-  "mmsi": 257903000,
-  "name": "VIKING STAR",
-  "lat": 37.938125,
-  "lon": 23.636615,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "VIKING STAR (passenger) is moored at Piraeus. Reported destination: PIRAEUS."
- },
- {
-  "id": "status-237112600",
-  "type": "vessel_status",
-  "mmsi": 237112600,
-  "name": "AG.ANTONIOS",
-  "lat": 38.03497333333333,
-  "lon": 23.551566666666666,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "AG.ANTONIOS (cargo) is stationary at Elefsina. Reported destination: GREEU."
- },
- {
   "id": "status-241843000",
   "type": "vessel_status",
   "mmsi": 241843000,
   "name": "SEAVEN GRACE",
-  "lat": 38.02307666666666,
-  "lon": 23.518091666666667,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 38.02322,
+  "lon": 23.518173333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "SEAVEN GRACE (tanker) is at anchor at Elefsis Bay anchorage. Reported destination: GRASS."
+ },
+ {
+  "id": "status-241777000",
+  "type": "vessel_status",
+  "mmsi": 241777000,
+  "name": "KRITI FUTURE",
+  "lat": 38.008008333333336,
+  "lon": 23.595133333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "KRITI FUTURE is moored at 5 km off Perama."
  },
  {
   "id": "status-240612000",
   "type": "vessel_status",
   "mmsi": 240612000,
   "name": "IFESTOS 3",
-  "lat": 37.948035,
-  "lon": 23.583068333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "IFESTOS 3 (special craft) is underway at 9 knots near 2 km off Perama, heading southwest. Reported destination: PIRAEUS."
+  "lat": 37.953655000000005,
+  "lon": 23.588638333333332,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "IFESTOS 3 (special craft) is underway at 2 knots near 2 km off Perama, heading north. Reported destination: PIRAEUS."
  },
  {
   "id": "status-241923000",
   "type": "vessel_status",
   "mmsi": 241923000,
   "name": "PROTUG 85-1",
-  "lat": 37.95858666666666,
-  "lon": 23.561986666666666,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.95857,
+  "lon": 23.561991666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PROTUG 85-1 (special craft) is stationary at Perama. Reported destination: SALAMIS."
  },
  {
@@ -2620,54 +2770,34 @@
   "text": "CHRISTOS XLI (special craft) is stationary at 2 km off Perama. Reported destination: GRSAL."
  },
  {
+  "id": "status-240706900",
+  "type": "vessel_status",
+  "mmsi": 240706900,
+  "name": "PILOT BOAT PY73",
+  "lat": 37.937675,
+  "lon": 23.62636666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "PILOT BOAT PY73 (special craft) is stationary at Piraeus."
+ },
+ {
   "id": "status-255915966",
   "type": "vessel_status",
   "mmsi": 255915966,
   "name": "SAINT DIMITRIOS",
-  "lat": 37.88159666666666,
-  "lon": 23.515246666666666,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.881706666666666,
+  "lon": 23.515465,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "SAINT DIMITRIOS (cargo) is at anchor at open water (37.882, 23.515). Reported destination: GR PIR."
- },
- {
-  "id": "status-636018167",
-  "type": "vessel_status",
-  "mmsi": 636018167,
-  "name": "CONTSHIP ECO",
-  "lat": 37.891086666666666,
-  "lon": 23.526778333333333,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "CONTSHIP ECO (cargo) is at anchor at Piraeus anchorage. Reported destination: GR PIR."
  },
  {
   "id": "status-239546200",
   "type": "vessel_status",
   "mmsi": 239546200,
   "name": "KONSTANTINOS K",
-  "lat": 37.96496,
-  "lon": 23.528986666666665,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.964974999999995,
+  "lon": 23.529010000000003,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "KONSTANTINOS K (passenger) is stationary at Salamina (Paloukia). Reported destination: PERAMA-PALOUKIA."
- },
- {
-  "id": "status-319303100",
-  "type": "vessel_status",
-  "mmsi": 319303100,
-  "name": "S5",
-  "lat": 38.00947,
-  "lon": 23.529963333333335,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "S5 (pleasure) is underway at 10 knots near 3 km off Elefsina, heading east. Reported destination: ES PMI > GR SKA."
- },
- {
-  "id": "status-248870000",
-  "type": "vessel_status",
-  "mmsi": 248870000,
-  "name": "LOUTRO",
-  "lat": 37.91008333333333,
-  "lon": 23.098946666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "LOUTRO is at anchor at open water (37.910, 23.099)."
  },
  {
   "id": "status-232063992",
@@ -2680,16 +2810,6 @@
   "text": "KHALAS is stationary at open water (37.917, 23.099)."
  },
  {
-  "id": "status-249328000",
-  "type": "vessel_status",
-  "mmsi": 249328000,
-  "name": "APMONIA",
-  "lat": 37.941833333333335,
-  "lon": 23.669966666666667,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "APMONIA (pleasure) is moored at 3 km off Piraeus. Reported destination: MARINA ATHINON."
- },
- {
   "id": "status-563024600",
   "type": "vessel_status",
   "mmsi": 563024600,
@@ -2700,24 +2820,14 @@
   "text": "MIMMI SCHULTE is underway at 13 knots near open water (37.574, 23.783), heading north."
  },
  {
-  "id": "status-241671000",
-  "type": "vessel_status",
-  "mmsi": 241671000,
-  "name": "BLUE CARRIER 1",
-  "lat": 37.952308333333335,
-  "lon": 23.606265,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "BLUE CARRIER 1 (cargo) is moored at 3 km off Piraeus. Reported destination: PIRAEUS."
- },
- {
   "id": "status-239869900",
   "type": "vessel_status",
   "mmsi": 239869900,
   "name": "POSEIDON",
-  "lat": 37.86470333333333,
-  "lon": 23.525624999999998,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "POSEIDON (tanker) is stationary at open water (37.865, 23.526). Reported destination: KERATSINI."
+  "lat": 37.86501333333333,
+  "lon": 23.525718333333334,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "POSEIDON (tanker) is underway at 1 knots near open water (37.865, 23.526). Reported destination: KERATSINI."
  },
  {
   "id": "status-636020663",
@@ -2764,30 +2874,20 @@
   "type": "vessel_status",
   "mmsi": 240154600,
   "name": "DEEP WATER",
-  "lat": 37.91487666666667,
-  "lon": 23.699745,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.91487166666666,
+  "lon": 23.699716666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "DEEP WATER is stationary at 6 km off Piraeus."
- },
- {
-  "id": "status-354198000",
-  "type": "vessel_status",
-  "mmsi": 354198000,
-  "name": "EPSILON SEA",
-  "lat": 38.01712666666666,
-  "lon": 23.51601,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "EPSILON SEA (tanker) is at anchor at Elefsis Bay anchorage. Reported destination: GR EEU."
  },
  {
   "id": "status-240815300",
   "type": "vessel_status",
   "mmsi": 240815300,
   "name": "NIKOLETA",
-  "lat": 37.88782666666667,
-  "lon": 23.597898333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "NIKOLETA is underway at 9 knots near Piraeus anchorage, heading southeast."
+  "lat": 37.83011166666667,
+  "lon": 23.623071666666664,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "NIKOLETA is underway at 10 knots near open water (37.830, 23.623), heading south."
  },
  {
   "id": "status-271000744",
@@ -2805,39 +2905,69 @@
   "mmsi": 237526000,
   "name": "PANAGIOTA 2",
   "lat": 37.95783666666667,
-  "lon": 23.612000000000002,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lon": 23.612016666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PANAGIOTA 2 (fishing) is stationary at 3 km off Piraeus."
- },
- {
-  "id": "status-563195800",
-  "type": "vessel_status",
-  "mmsi": 563195800,
-  "name": "BALTIC NARVAL",
-  "lat": 37.888195,
-  "lon": 23.534068333333334,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "BALTIC NARVAL (tanker) is at anchor at Piraeus anchorage. Reported destination: TRIZT."
  },
  {
   "id": "status-351259000",
   "type": "vessel_status",
   "mmsi": 351259000,
   "name": "GAZ INTERCEPTOR",
-  "lat": 37.88045,
-  "lon": 23.592666666666666,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "GAZ INTERCEPTOR (tanker) is underway at 0 knots near Piraeus anchorage, heading north. Reported destination: GR ASS."
+  "lat": 37.882616666666664,
+  "lon": 23.590700000000002,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "GAZ INTERCEPTOR (tanker) is underway at 4 knots near Piraeus anchorage, heading southwest. Reported destination: GR ASS."
+ },
+ {
+  "id": "status-240517900",
+  "type": "vessel_status",
+  "mmsi": 240517900,
+  "name": "EXTRA MILE",
+  "lat": 37.69405833333334,
+  "lon": 24.061195,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "EXTRA MILE is stationary at 2 km off Lavrio."
+ },
+ {
+  "id": "status-229773000",
+  "type": "vessel_status",
+  "mmsi": 229773000,
+  "name": "TAHITI",
+  "lat": 37.86526333333334,
+  "lon": 23.525735,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "TAHITI is at anchor at open water (37.865, 23.526)."
+ },
+ {
+  "id": "status-247439600",
+  "type": "vessel_status",
+  "mmsi": 247439600,
+  "name": "EVER COZY",
+  "lat": 37.61318333333334,
+  "lon": 23.757095,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "EVER COZY is underway at 12 knots near open water (37.613, 23.757), heading north."
  },
  {
   "id": "status-538009852",
   "type": "vessel_status",
   "mmsi": 538009852,
   "name": "MARLIN LA PLATA",
-  "lat": 37.88386333333334,
-  "lon": 23.518525,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "MARLIN LA PLATA (tanker) is at anchor at open water (37.884, 23.519). Reported destination: GRPIR."
+  "lat": 37.883271666666666,
+  "lon": 23.51884,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MARLIN LA PLATA (tanker) is at anchor at open water (37.883, 23.519). Reported destination: GRPIR."
+ },
+ {
+  "id": "status-241347000",
+  "type": "vessel_status",
+  "mmsi": 241347000,
+  "name": "EPISKOPI",
+  "lat": 37.91717166666667,
+  "lon": 23.086816666666667,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "EPISKOPI is stationary at 7 km off Corinth Canal (Isthmia)."
  },
  {
   "id": "status-241771000",
@@ -2864,9 +2994,9 @@
   "type": "vessel_status",
   "mmsi": 249050000,
   "name": "PG GAS PIONEER",
-  "lat": 37.92070666666667,
-  "lon": 23.54822,
-  "time_utc": "2026-12-22T10:43:35+00:00",
+  "lat": 37.920791666666666,
+  "lon": 23.548503333333333,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PG GAS PIONEER is at anchor at Piraeus anchorage."
  },
  {
@@ -2874,20 +3004,20 @@
   "type": "vessel_status",
   "mmsi": 237038200,
   "name": "PLATYTERATONOURANON",
-  "lat": 37.936553333333336,
-  "lon": 23.685428333333334,
-  "time_utc": "2026-12-22T10:26:32+00:00",
+  "lat": 37.93656333333333,
+  "lon": 23.685433333333332,
+  "time_utc": "2026-12-22T11:05:50+00:00",
   "text": "PLATYTERATONOURANON is stationary at 4 km off Piraeus."
  },
  {
-  "id": "status-240626600",
+  "id": "status-241159000",
   "type": "vessel_status",
-  "mmsi": 240626600,
-  "name": "",
-  "lat": 37.77079166666667,
-  "lon": 23.45653,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "MMSI 240626600 is stationary at Souvala."
+  "mmsi": 241159000,
+  "name": "BLUE STAR PATMOS",
+  "lat": 37.94101666666666,
+  "lon": 23.62444,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "BLUE STAR PATMOS is stationary at Piraeus."
  },
  {
   "id": "status-241487000",
@@ -2898,16 +3028,6 @@
   "lon": 23.584781666666668,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "MARAN HELIOS is underway at 5 knots near open water (37.849, 23.585), heading west."
- },
- {
-  "id": "status-241585000",
-  "type": "vessel_status",
-  "mmsi": 241585000,
-  "name": "CH.GEMITZOGLOU",
-  "lat": 37.957675,
-  "lon": 23.609745,
-  "time_utc": "2026-12-22T10:06:24+00:00",
-  "text": "CH.GEMITZOGLOU is stationary at 3 km off Piraeus."
  },
  {
   "id": "status-248910000",
@@ -2924,20 +3044,20 @@
   "type": "vessel_status",
   "mmsi": 563274100,
   "name": "EVER MODEL",
-  "lat": 37.813318333333335,
-  "lon": 23.665263333333332,
-  "time_utc": "2026-12-22T10:26:32+00:00",
-  "text": "EVER MODEL is underway at 4 knots near open water (37.813, 23.665), heading northwest."
+  "lat": 37.85172333333333,
+  "lon": 23.641151666666666,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "EVER MODEL is underway at 4 knots near open water (37.852, 23.641), heading northwest."
  },
  {
   "id": "status-636019634",
   "type": "vessel_status",
   "mmsi": 636019634,
   "name": "KRITI LEGEND",
-  "lat": 37.78473666666666,
-  "lon": 23.683366666666664,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "KRITI LEGEND is underway at 10 knots near open water (37.785, 23.683), heading northwest."
+  "lat": 37.832951666666666,
+  "lon": 23.645609999999998,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "KRITI LEGEND is underway at 8 knots near open water (37.833, 23.646), heading northwest."
  },
  {
   "id": "status-256001557",
@@ -2954,10 +3074,10 @@
   "type": "vessel_status",
   "mmsi": 215705000,
   "name": "HOPE A",
-  "lat": 37.88343166666667,
-  "lon": 23.622113333333335,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "HOPE A is underway at 5 knots near 7 km off Piraeus, heading northwest."
+  "lat": 37.89710166666667,
+  "lon": 23.592483333333334,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "HOPE A is underway at 4 knots near Piraeus anchorage, heading west."
  },
  {
   "id": "status-232057930",
@@ -2974,10 +3094,10 @@
   "type": "vessel_status",
   "mmsi": 232063038,
   "name": "ORCA FISHER",
-  "lat": 37.559553333333334,
-  "lon": 23.726883333333333,
-  "time_utc": "2026-12-22T10:43:35+00:00",
-  "text": "ORCA FISHER is underway at 10 knots near open water (37.560, 23.727), heading north."
+  "lat": 37.62139833333333,
+  "lon": 23.74358,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "ORCA FISHER is underway at 10 knots near open water (37.621, 23.744), heading north."
  },
  {
   "id": "status-237506000",
@@ -2988,5 +3108,45 @@
   "lon": 24.010886666666668,
   "time_utc": "2026-12-22T10:43:35+00:00",
   "text": "AGIOS CHARALABOS II is stationary at Rafina."
+ },
+ {
+  "id": "status-240545000",
+  "type": "vessel_status",
+  "mmsi": 240545000,
+  "name": "",
+  "lat": 37.862853333333334,
+  "lon": 23.743615,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MMSI 240545000 is stationary at open water (37.863, 23.744)."
+ },
+ {
+  "id": "status-240669400",
+  "type": "vessel_status",
+  "mmsi": 240669400,
+  "name": "",
+  "lat": 37.91637,
+  "lon": 23.100641666666668,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "MMSI 240669400 is stationary at open water (37.916, 23.101)."
+ },
+ {
+  "id": "status-241463000",
+  "type": "vessel_status",
+  "mmsi": 241463000,
+  "name": "AEGEAN DREAM",
+  "lat": 37.52798166666666,
+  "lon": 23.81128,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "AEGEAN DREAM is underway at 11 knots near open water (37.528, 23.811), heading north."
+ },
+ {
+  "id": "status-256565000",
+  "type": "vessel_status",
+  "mmsi": 256565000,
+  "name": "SEVERINE",
+  "lat": 37.560140000000004,
+  "lon": 24.09359,
+  "time_utc": "2026-12-22T11:05:50+00:00",
+  "text": "SEVERINE is underway at 14 knots near open water (37.560, 24.094), heading southwest."
  }
 ]
