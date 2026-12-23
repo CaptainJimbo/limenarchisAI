@@ -1,75 +1,5 @@
 [
  {
-  "id": "2026-12-21T06:11:28+00:00-237363700-arrival",
-  "type": "arrival",
-  "mmsi": 237363700,
-  "name": "EVIA STAR",
-  "lat": 38.023695,
-  "lon": 24.011781666666664,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "EVIA STAR (passenger) arrived at Rafina at 06:11 UTC."
- },
- {
-  "id": "2026-12-21T06:11:28+00:00-237746400-arrival",
-  "type": "arrival",
-  "mmsi": 237746400,
-  "name": "THEOMITOR",
-  "lat": 37.96521,
-  "lon": 23.52956,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "THEOMITOR (passenger) arrived at Salamina (Paloukia) at 06:11 UTC."
- },
- {
-  "id": "2026-12-21T06:11:28+00:00-240707200-departure",
-  "type": "departure",
-  "mmsi": 240707200,
-  "name": "PILOT BOAT PY75",
-  "lat": 37.954026666666664,
-  "lon": 23.59767,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "PILOT BOAT PY75 (special craft) departed Piraeus at 06:11 UTC, making 9.6 knots."
- },
- {
-  "id": "2026-12-21T06:11:28+00:00-240989000-anchoring",
-  "type": "anchoring",
-  "mmsi": 240989000,
-  "name": "SKALOTI",
-  "lat": 37.912400000000005,
-  "lon": 23.045483333333333,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "SKALOTI anchored at 4 km off Corinth Canal (Isthmia) at 06:11 UTC."
- },
- {
-  "id": "2026-12-21T06:11:28+00:00-241904000-departure",
-  "type": "departure",
-  "mmsi": 241904000,
-  "name": "DIAS",
-  "lat": 37.94345666666666,
-  "lon": 23.600875,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "DIAS (special craft) departed Piraeus at 06:11 UTC, making 9.2 knots."
- },
- {
-  "id": "2026-12-21T06:11:28+00:00-census-Piraeus anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Piraeus anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "10 vessels lying at Piraeus anchorage at 06:11 UTC (down 1 since the previous snapshot)."
- },
- {
-  "id": "2026-12-21T06:11:28+00:00-census-Elefsis Bay anchorage",
-  "type": "anchorage_census",
-  "mmsi": null,
-  "name": "Elefsis Bay anchorage",
-  "lat": null,
-  "lon": null,
-  "time_utc": "2026-12-21T06:11:28+00:00",
-  "text": "6 vessels lying at Elefsis Bay anchorage at 06:11 UTC (up 1 since the previous snapshot)."
- },
- {
   "id": "2026-12-21T06:41:47+00:00-237112600-arrival",
   "type": "arrival",
   "mmsi": 237112600,
@@ -6228,5 +6158,55 @@
   "lon": null,
   "time_utc": "2026-12-23T06:08:24+00:00",
   "text": "11 vessels lying at Elefsis Bay anchorage at 06:08 UTC (up 3 since the previous snapshot)."
+ },
+ {
+  "id": "2026-12-23T06:34:06+00:00-237363700-departure",
+  "type": "departure",
+  "mmsi": 237363700,
+  "name": "EVIA STAR",
+  "lat": 38.023385,
+  "lon": 24.035176666666665,
+  "time_utc": "2026-12-23T06:34:06+00:00",
+  "text": "EVIA STAR (passenger) departed Rafina at 06:34 UTC, making 15.0 knots."
+ },
+ {
+  "id": "2026-12-23T06:34:06+00:00-237592700-departure",
+  "type": "departure",
+  "mmsi": 237592700,
+  "name": "AIAKOS",
+  "lat": 37.959230000000005,
+  "lon": 23.53819,
+  "time_utc": "2026-12-23T06:34:06+00:00",
+  "text": "AIAKOS (passenger) departed Salamina (Paloukia) at 06:34 UTC, making 7.4 knots."
+ },
+ {
+  "id": "2026-12-23T06:34:06+00:00-240672000-arrival",
+  "type": "arrival",
+  "mmsi": 240672000,
+  "name": "BLUE STAR CHIOS",
+  "lat": 37.941024999999996,
+  "lon": 23.624495000000003,
+  "time_utc": "2026-12-23T06:34:06+00:00",
+  "text": "BLUE STAR CHIOS (passenger) arrived at Piraeus at 06:34 UTC."
+ },
+ {
+  "id": "2026-12-23T06:34:06+00:00-241775000-anchoring",
+  "type": "anchoring",
+  "mmsi": 241775000,
+  "name": "ITANOS",
+  "lat": 37.90940333333333,
+  "lon": 23.08058833333333,
+  "time_utc": "2026-12-23T06:34:06+00:00",
+  "text": "ITANOS (special craft) anchored at 7 km off Corinth Canal (Isthmia) at 06:34 UTC."
+ },
+ {
+  "id": "2026-12-23T06:34:06+00:00-census-Piraeus anchorage",
+  "type": "anchorage_census",
+  "mmsi": null,
+  "name": "Piraeus anchorage",
+  "lat": null,
+  "lon": null,
+  "time_utc": "2026-12-23T06:34:06+00:00",
+  "text": "5 vessels lying at Piraeus anchorage at 06:34 UTC (down 5 since the previous snapshot)."
  }
 ]
